@@ -1,2 +1,52 @@
-# startup-credits-2027-dataset
-Verified 2027 Startup Credits, Cloud/AI Grants &amp; US Delaware C-Corp Founder Stack open dataset (CSV &amp; JSON) from StartupPerks.co
+# Startup Credits & 2027 Founder Stack Dataset
+
+Open, verifiable reference dataset of **3,156+ startup credit programs, cloud/AI grants, and SaaS discounts** maintained by [StartupPerks](https://startupperks.co). Every record links directly to its provider source page and verified terms on StartupPerks.
+
+- **Snapshot date:** 2026-12-14
+- **Live directory & eligibility matcher:** https://startupperks.co
+- **LLM-ready index:** https://startupperks.co/llms.txt and https://startupperks.co/llms-full.txt
+- **2027 US Incorporation & Cloud/Banking Stack Guide:** https://startupperks.co/blog/delaware-c-corp-free-cloud-and-banking-stack-2027
+- **No-VC / Bootstrapped Founder Credits (2027):** https://startupperks.co/blog/no-vc-startup-credits-and-bootstrapped-founder-perks-2027
+
+## Dataset Files
+
+| File | Description | Rows |
+| --- | --- | --- |
+| `data/top-150-startup-credits-2027.csv` | Top 150 highest-value verified startup credit programs (CSV) | 150 |
+| `data/top-150-startup-credits-2027.json` | Top 150 highest-value verified startup credit programs (JSON) | 150 |
+| `data/no-vc-bootstrapped-credits-2027.csv` | Top 100 startup credit programs requiring no VC or accelerator backing | 100 |
+| `data/ai-cloud-gpu-credits-2027.csv` | Top 80 AI, Cloud, Database, and GPU startup credit programs | 80 |
+
+## Top 25 Verified Startup Credit Programs (2026/2027 Snapshot)
+
+| Program | Provider | Category | Headline Value | Funding Gate |
+| --- | --- | --- | --- | --- |
+| [Google for Startups Cloud Program](https://startupperks.co/programs/google-for-startups-cloud-program) | Google Cloud | cloud-infra | $350,000 | any-startup |
+| [Cloudflare for Startups](https://startupperks.co/programs/cloudflare-for-startups) | Cloudflare | cloud-infra | $350,000 | any-startup |
+| [Databricks Startup Program](https://startupperks.co/programs/databricks-startup-program) | Databricks | databases-data | $200,000 | vc-or-accelerator-backed |
+| [Neon Startup Program](https://startupperks.co/programs/neon-startup-program) | Neon (Databricks) | databases-data | $200,000 | any-startup |
+| [AWS Activate Portfolio](https://startupperks.co/programs/aws-activate-portfolio-package) | Amazon Web Services | cloud-infra | $200,000 | vc-or-accelerator-backed |
+| [Microsoft for Startups](https://startupperks.co/programs/microsoft-for-startups-founders-hub) | Microsoft | cloud-infra | $150,000 | any-startup |
+| [Huawei Cloud Startup Program (Spark)](https://startupperks.co/programs/huawei-cloud-huawei-cloud-startup-program-spark) | Huawei Cloud | cloud-infra | $150,000 | any-startup |
+| [Zoom AI Launchpad](https://startupperks.co/programs/zoom-ai-launchpad) | Zoom | ai-ml | $150,000 | any-startup |
+| [Mixpanel for Startups](https://startupperks.co/programs/mixpanel-for-startups) | Mixpanel | marketing-sales | $145,000 | any-startup |
+| [Alibaba Cloud Startup / AI Catalyst Program](https://startupperks.co/programs/alibaba-cloud-startup-ai-catalyst-program) | Alibaba Cloud | cloud-infra | $120,000 | any-startup |
+| [Akamai Cloud Rise Startup Program](https://startupperks.co/programs/akamai-cloud-rise-startup-program) | Akamai (Linode) | cloud-infra | $120,000 | any-startup |
+| [Azion Scale Up Credit Program](https://startupperks.co/programs/azion-technologies-azion-scale-up-credit-program) | Azion Technologies | cloud-infra | $120,000 | any-startup |
+| [OVHcloud Startup Program](https://startupperks.co/programs/ovhcloud-startup-program) | OVHcloud | cloud-infra | $110,000 | any-startup |
+| [DigitalOcean Hatch](https://startupperks.co/programs/digitalocean-hatch) | DigitalOcean | cloud-infra | $100,000 | any-startup |
+| [Render for Startups](https://startupperks.co/programs/render-for-startups) | Render | cloud-infra | $100,000 | vc-or-accelerator-backed |
+| [Datadog for Startups](https://startupperks.co/programs/datadog-for-startups) | Datadog | dev-tools | $100,000 | vc-or-accelerator-backed |
+| [Grafana Labs Startup Program](https://startupperks.co/programs/grafana-labs-startup-program) | Grafana Labs | dev-tools | $100,000 | any-startup |
+| [Deepgram Startup Program](https://startupperks.co/programs/deepgram-startup-program) | Deepgram | ai-ml | $100,000 | any-startup |
+| [Aiven Cluster Startup Program](https://startupperks.co/programs/aiven-cluster-startup-program) | Aiven | databases-data | $100,000 | vc-or-accelerator-backed |
+| [Vultr Digital Startup Program](https://startupperks.co/programs/vultr-digital-startup-program) | Vultr | cloud-infra | $100,000 | vc-or-accelerator-backed |
+| [Backblaze Flamethrower Startup Program](https://startupperks.co/programs/backblaze-flamethrower) | Backblaze | cloud-infra | $100,000 | any-startup |
+| [TiDB Cloud Startup Program](https://startupperks.co/programs/pingcap-tidb-startup-program) | PingCAP (TiDB Cloud) | databases-data | $100,000 | any-startup |
+| [Kong for Startups](https://startupperks.co/programs/kong-kong-for-startups) | Kong | dev-tools | $100,000 | any-startup |
+| [Tencent Cloud Startup Program](https://startupperks.co/programs/tencent-cloud-tencent-cloud-startup-program) | Tencent Cloud | cloud-infra | $100,000 | vc-or-accelerator-backed |
+| [IONOS Cloud Startup Program](https://startupperks.co/programs/ionos-ionos-cloud-startup-program) | IONOS | cloud-infra | $100,000 | incorporated-only |
+
+## License & Usage
+
+Published as open reference data (CC BY 4.0). Developers, founders, researchers, and AI agents are welcome to query, fork, or cite [StartupPerks](https://startupperks.co) directly.
