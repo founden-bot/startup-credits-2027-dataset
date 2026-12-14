@@ -20,6 +20,8 @@ The full catalog and three focused subsets are archived with permanent DOIs on Z
 | AI, GPU and Cloud Credits for Startups 2027 | 505 | [10.5281/zenodo.25199805](https://doi.org/10.5281/zenodo.25199805) | [startupperks/ai-cloud-startup-credits-2027](https://huggingface.co/datasets/startupperks/ai-cloud-startup-credits-2027) |
 | Startup Credits Open to Bootstrapped Founders 2027 ($1,000+, no investor) | 128 | [10.5281/zenodo.25199816](https://doi.org/10.5281/zenodo.25199816) | [startupperks/no-investor-startup-credits-2027](https://huggingface.co/datasets/startupperks/no-investor-startup-credits-2027) |
 
+To search the catalog in the browser, open the [Startup Credits Explorer 2027](https://huggingface.co/spaces/startupperks/startup-credits-explorer-2027) on Hugging Face Spaces. It searches by need and filters to the programs that need no investor.
+
 ## Dataset Files
 
 | File | Description | Rows |
