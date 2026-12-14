@@ -4,6 +4,7 @@ Open, verifiable reference dataset of **3,156+ startup credit programs, cloud/AI
 
 - **Snapshot date:** 2026-12-14
 - **Live directory & eligibility matcher:** https://startupperks.co
+- **MCP Server for AI Coding Agents:** https://startupperks.co/mcp-server
 - **LLM-ready index:** https://startupperks.co/llms.txt and https://startupperks.co/llms-full.txt
 - **2027 US Incorporation & Cloud/Banking Stack Guide:** https://startupperks.co/blog/delaware-c-corp-free-cloud-and-banking-stack-2027
 - **No-VC / Bootstrapped Founder Credits (2027):** https://startupperks.co/blog/no-vc-startup-credits-and-bootstrapped-founder-perks-2027
@@ -16,6 +17,8 @@ Open, verifiable reference dataset of **3,156+ startup credit programs, cloud/AI
 | `data/top-150-startup-credits-2027.json` | Top 150 highest-value verified startup credit programs (JSON) | 150 |
 | `data/no-vc-bootstrapped-credits-2027.csv` | Top 100 startup credit programs requiring no VC or accelerator backing | 100 |
 | `data/ai-cloud-gpu-credits-2027.csv` | Top 80 AI, Cloud, Database, and GPU startup credit programs | 80 |
+| `data/startup-banking-legal-hr-2027.csv` | Top 100 startup banking, fintech, legal, security, and HR/payroll programs | 100 |
+| `data/delaware-c-corp-2027-stack.md` | Recommended January 2027 US Delaware C-Corp & bootstrapped claim order | Guide |
 
 ## Top 25 Verified Startup Credit Programs (2026/2027 Snapshot)
 
