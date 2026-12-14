@@ -9,6 +9,17 @@ Open, verifiable reference dataset of **3,156+ startup credit programs, cloud/AI
 - **2027 US Incorporation & Cloud/Banking Stack Guide:** https://startupperks.co/blog/delaware-c-corp-free-cloud-and-banking-stack-2027
 - **No-VC / Bootstrapped Founder Credits (2027):** https://startupperks.co/blog/no-vc-startup-credits-and-bootstrapped-founder-perks-2027
 
+## Citable Copies (DOIs) and Hugging Face Datasets
+
+The full catalog and three focused subsets are archived with permanent DOIs on Zenodo and published on the Hugging Face Hub (all CC BY 4.0, snapshot 2026-12-14):
+
+| Dataset | Records | Zenodo DOI | Hugging Face |
+| --- | --- | --- | --- |
+| StartupPerks Open Dataset (full catalog) | 3,156 | [10.5281/zenodo.25199697](https://doi.org/10.5281/zenodo.25199697) | [startupperks/startup-perks](https://huggingface.co/datasets/startupperks/startup-perks) |
+| US Startup Formation Stack 2027 (banking, finance, legal, HR, compliance) | 600 | [10.5281/zenodo.25199786](https://doi.org/10.5281/zenodo.25199786) | [startupperks/startup-formation-stack-2027](https://huggingface.co/datasets/startupperks/startup-formation-stack-2027) |
+| AI, GPU and Cloud Credits for Startups 2027 | 505 | [10.5281/zenodo.25199805](https://doi.org/10.5281/zenodo.25199805) | [startupperks/ai-cloud-startup-credits-2027](https://huggingface.co/datasets/startupperks/ai-cloud-startup-credits-2027) |
+| Startup Credits Open to Bootstrapped Founders 2027 ($1,000+, no investor) | 128 | [10.5281/zenodo.25199816](https://doi.org/10.5281/zenodo.25199816) | [startupperks/no-investor-startup-credits-2027](https://huggingface.co/datasets/startupperks/no-investor-startup-credits-2027) |
+
 ## Dataset Files
 
 | File | Description | Rows |
