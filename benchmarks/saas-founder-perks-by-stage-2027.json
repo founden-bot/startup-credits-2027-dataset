@@ -1,0 +1,774 @@
+{
+  "snapshot_date": "2026-12-14",
+  "target_cohort": "January 2027 US LLC & Delaware C-Corp Founders",
+  "source": "https://startupperks.co/data",
+  "license": "CC-BY-4.0",
+  "total_active_programs": 3078,
+  "categories": {
+    "Finance & Ops": {
+      "count": 170,
+      "top_10": [
+        {
+          "name": "Pilot Startup Booster + Pre-Revenue Discount",
+          "provider": "Pilot",
+          "value_text": "$750 for your first year",
+          "value_usd": 750,
+          "eligibility": "Incorporated",
+          "url": "https://startupperks.co/programs/pilot-startup-booster-pre-revenue-discount"
+        },
+        {
+          "name": "ChartMogul for Startups",
+          "provider": "ChartMogul",
+          "value_text": "Free up to $10K MRR + $600 startup discount",
+          "value_usd": 600,
+          "eligibility": "No funding needed",
+          "url": "https://startupperks.co/programs/chartmogul-for-startups"
+        },
+        {
+          "name": "inFlow Black Friday 2026",
+          "provider": "inFlow Inventory",
+          "value_text": "Free onboarding worth $499",
+          "value_usd": 499,
+          "eligibility": "No funding needed",
+          "url": "https://startupperks.co/programs/inflow-black-friday-2026"
+        },
+        {
+          "name": "Fondo Tax Credits + Startup Bookkeeping (YC partner deal)",
+          "provider": "Fondo",
+          "value_text": "Up to $500,000 per year in R&D tax credits",
+          "value_usd": null,
+          "eligibility": "No funding needed",
+          "url": "https://startupperks.co/programs/fondo-tax-credits-startup-bookkeeping-yc-partner-deal"
+        },
+        {
+          "name": "Ramp for Startups / Partner Rewards",
+          "provider": "Ramp",
+          "value_text": "Over $350,000 in partner rewards",
+          "value_usd": null,
+          "eligibility": "No funding needed",
+          "url": "https://startupperks.co/programs/ramp-for-startups-partner-rewards"
+        },
+        {
+          "name": "Every.io Free Incorporation + All-in-One Back Office",
+          "provider": "Every",
+          "value_text": "Free Delaware C-Corp incorporation",
+          "value_usd": null,
+          "eligibility": "No funding needed",
+          "url": "https://startupperks.co/programs/every-io-free-incorporation-all-in-one-back-office"
+        },
+        {
+          "name": "Carta Launch (Free Cap Table Tier)",
+          "provider": "Carta",
+          "value_text": "Free",
+          "value_usd": null,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/carta-launch-free-cap-table-tier"
+        },
+        {
+          "name": "Firstbase Start (US incorporation + perks)",
+          "provider": "Firstbase",
+          "value_text": "Firstbase Accounting for free",
+          "value_usd": null,
+          "eligibility": "No funding needed",
+          "url": "https://startupperks.co/programs/firstbase-start-us-incorporation-perks"
+        },
+        {
+          "name": "Chargebee for Startups",
+          "provider": "Chargebee",
+          "value_text": "Free billing to $1M",
+          "value_usd": null,
+          "eligibility": "VC / accelerator-backed",
+          "url": "https://startupperks.co/programs/chargebee-for-startups"
+        },
+        {
+          "name": "Wave Starter (Free Accounting & Invoicing)",
+          "provider": "Wave",
+          "value_text": "Create unlimited estimates, invoices, bills, and bookkeeping records; invoice on-the-go with the mobile app; manage cash flow and customers in one dashboard",
+          "value_usd": null,
+          "eligibility": "No funding needed",
+          "url": "https://startupperks.co/programs/wave-free-accounting"
+        }
+      ]
+    },
+    "Cloud & Infrastructure": {
+      "count": 184,
+      "top_10": [
+        {
+          "name": "Denvr AI Ascend",
+          "provider": "Denvr Dataworks",
+          "value_text": "Up to $500,000 in production credits",
+          "value_usd": 500000,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/denvr-dataworks-denvr-ai-ascend"
+        },
+        {
+          "name": "Google for Startups Cloud Program",
+          "provider": "Google Cloud",
+          "value_text": "Up to $350,000 in Cloud credits over two years",
+          "value_usd": 350000,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/google-for-startups-cloud-program"
+        },
+        {
+          "name": "Cloudflare for Startups",
+          "provider": "Cloudflare",
+          "value_text": "Up to $350,000 in credits for a year",
+          "value_usd": 350000,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/cloudflare-for-startups"
+        },
+        {
+          "name": "AWS Activate Portfolio",
+          "provider": "Amazon Web Services",
+          "value_text": "Up to $200,000 USD in Activate Credits",
+          "value_usd": 200000,
+          "eligibility": "VC / accelerator-backed",
+          "url": "https://startupperks.co/programs/aws-activate-portfolio-package"
+        },
+        {
+          "name": "Microsoft for Startups",
+          "provider": "Microsoft",
+          "value_text": "Up to $150K USD in Startup credits",
+          "value_usd": 150000,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/microsoft-for-startups-founders-hub"
+        },
+        {
+          "name": "Alibaba Cloud Startup / AI Catalyst Program",
+          "provider": "Alibaba Cloud",
+          "value_text": "Up to 2B free Model Studio tokens + up to $120k cloud credits support",
+          "value_usd": 120000,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/alibaba-cloud-startup-ai-catalyst-program"
+        },
+        {
+          "name": "Akamai Cloud Rise Startup Program",
+          "provider": "Akamai (Linode)",
+          "value_text": "Up to US$120,000 in cloud credits during the first year",
+          "value_usd": 120000,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/akamai-cloud-rise-startup-program"
+        },
+        {
+          "name": "Azion Scale Up Credit Program",
+          "provider": "Azion Technologies",
+          "value_text": "Up to $120,000 in incentive credits",
+          "value_usd": 120000,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/azion-technologies-azion-scale-up-credit-program"
+        },
+        {
+          "name": "Render for Startups",
+          "provider": "Render",
+          "value_text": "Up to $100K in startup credits",
+          "value_usd": 100000,
+          "eligibility": "VC / accelerator-backed",
+          "url": "https://startupperks.co/programs/render-for-startups"
+        },
+        {
+          "name": "Vultr Digital Startup Program",
+          "provider": "Vultr",
+          "value_text": "Up to $100K in cloud credits and 35% long-term discounts",
+          "value_usd": 100000,
+          "eligibility": "VC / accelerator-backed",
+          "url": "https://startupperks.co/programs/vultr-digital-startup-program"
+        }
+      ]
+    },
+    "Banking & Fintech": {
+      "count": 118,
+      "top_10": [
+        {
+          "name": "GoCardless 90 days of fee-free transactions",
+          "provider": "GoCardless",
+          "value_text": "90 days without transaction fees, up to $10,000 USD in the United States",
+          "value_usd": 10000,
+          "eligibility": "No funding needed",
+          "url": "https://startupperks.co/programs/gocardless-90-day-fee-free"
+        },
+        {
+          "name": "Stripe Atlas (Incorporation + Credits + Perks)",
+          "provider": "Stripe",
+          "value_text": "$2,500 in credits for Stripe products",
+          "value_usd": 2500,
+          "eligibility": "No funding needed",
+          "url": "https://startupperks.co/programs/stripe-atlas-incorporation-credits-perks"
+        },
+        {
+          "name": "Circle Credits Program",
+          "provider": "Circle",
+          "value_text": "Up to $1,000 in credits",
+          "value_usd": 1000,
+          "eligibility": "No funding needed",
+          "url": "https://startupperks.co/programs/circle-circle-credits-program"
+        },
+        {
+          "name": "Socure Launch",
+          "provider": "Socure",
+          "value_text": "$1,000 per month in credits; usage\u2011based pricing after credits are applied",
+          "value_usd": 1000,
+          "eligibility": "No funding needed",
+          "url": "https://startupperks.co/programs/socure-launch"
+        },
+        {
+          "name": "Brex for Startups (partner perks)",
+          "provider": "Brex",
+          "value_text": "Over $350,000 in partner discounts",
+          "value_usd": null,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/brex-for-startups-partner-perks"
+        },
+        {
+          "name": "Mercury Business Banking + Referral Bonus",
+          "provider": "Mercury",
+          "value_text": "Referral bonuses (amounts displayed on your referral landing page)",
+          "value_usd": null,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/mercury-business-banking-new-account-cash-bonus"
+        },
+        {
+          "name": "Rho Business Banking + Treasury",
+          "provider": "Rho",
+          "value_text": "Up to 2% cashback on cards (Rho Platinum) + free business checking",
+          "value_usd": null,
+          "eligibility": "Incorporated",
+          "url": "https://startupperks.co/programs/rho-business-banking-treasury-new-account-cash-bonus"
+        },
+        {
+          "name": "Arc Treasury & Cash Management for Startups",
+          "provider": "Arc",
+          "value_text": "Up to 4.10% yield + up to $2.5M in FDIC insurance eligibility",
+          "value_usd": null,
+          "eligibility": "VC / accelerator-backed",
+          "url": "https://startupperks.co/programs/arc-treasury-and-cash-management-for-startups"
+        },
+        {
+          "name": "Meow Business Banking for Startups",
+          "provider": "Meow",
+          "value_text": "No fees on domestic and international wires",
+          "value_usd": null,
+          "eligibility": "Incorporated",
+          "url": "https://startupperks.co/programs/meow-business-banking-for-startups"
+        },
+        {
+          "name": "Mercury (startup banking + Perks marketplace)",
+          "provider": "Mercury",
+          "value_text": "$0/month business banking + partner perks marketplace",
+          "value_usd": null,
+          "eligibility": "No funding needed",
+          "url": "https://startupperks.co/programs/mercury-startup-banking-perks-marketplace"
+        }
+      ]
+    },
+    "Databases & Data": {
+      "count": 139,
+      "top_10": [
+        {
+          "name": "Databricks Startup Program",
+          "provider": "Databricks",
+          "value_text": "Up to $200K in credits across Databricks and Neon",
+          "value_usd": 200000,
+          "eligibility": "VC / accelerator-backed",
+          "url": "https://startupperks.co/programs/databricks-startup-program"
+        },
+        {
+          "name": "Neon Startup Program",
+          "provider": "Neon (Databricks)",
+          "value_text": "Up to $200K in Neon and Databricks credits",
+          "value_usd": 200000,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/neon-startup-program"
+        },
+        {
+          "name": "Aiven Cluster Startup Program",
+          "provider": "Aiven",
+          "value_text": "From $12,000 up to $100,000 in Aiven credits over 12 months",
+          "value_usd": 100000,
+          "eligibility": "VC / accelerator-backed",
+          "url": "https://startupperks.co/programs/aiven-cluster-startup-program"
+        },
+        {
+          "name": "TiDB Cloud Startup Program",
+          "provider": "PingCAP (TiDB Cloud)",
+          "value_text": "Up to $100,000 in TiDB Cloud credits",
+          "value_usd": 100000,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/pingcap-tidb-startup-program"
+        },
+        {
+          "name": "Airbyte Startup Program (YC)",
+          "provider": "Airbyte",
+          "value_text": "$75,000 in credits",
+          "value_usd": 75000,
+          "eligibility": "Accelerator-backed",
+          "url": "https://startupperks.co/programs/airbyte-startup-program-yc"
+        },
+        {
+          "name": "Fivetran Startup Program",
+          "provider": "Fivetran",
+          "value_text": "$50k in free usage",
+          "value_usd": 50000,
+          "eligibility": "Accelerator-backed",
+          "url": "https://startupperks.co/programs/fivetran-startup-program"
+        },
+        {
+          "name": "Guepard for Startups",
+          "provider": "Guepard",
+          "value_text": "Up to $30,000 in Guepard platform credits over 12 months",
+          "value_usd": 30000,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/guepard-for-startups"
+        },
+        {
+          "name": "Definite for Startups",
+          "provider": "Definite",
+          "value_text": "$25,000 in Definite credits + a year of Platform free",
+          "value_usd": 25000,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/definite-startups"
+        },
+        {
+          "name": "Neo4j Startup Program",
+          "provider": "Neo4j",
+          "value_text": "Up to $20K in Aura credits",
+          "value_usd": 20000,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/neo4j-startup-program"
+        },
+        {
+          "name": "Lightdash for Startups",
+          "provider": "Lightdash",
+          "value_text": "Up to $18,000 in Lightdash credits + 50% off Lightdash Cloud or Pro for 12 months",
+          "value_usd": 18000,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/lightdash-startups"
+        }
+      ]
+    },
+    "Marketing & Sales": {
+      "count": 620,
+      "top_10": [
+        {
+          "name": "Vonage for Startups",
+          "provider": "Vonage",
+          "value_text": "Up to $75,000 in Vonage API credits",
+          "value_usd": 75000,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/vonage-vonage-for-startups"
+        },
+        {
+          "name": "Appice Liftoff Startup Programme",
+          "provider": "Appice",
+          "value_text": "Up to $50K in credits, valid for 12 months",
+          "value_usd": 50000,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/appice-liftoff-startup-program"
+        },
+        {
+          "name": "Netcore Startup Program",
+          "provider": "Netcore Cloud",
+          "value_text": "Up to $30,000 in platform credits",
+          "value_usd": 30000,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/netcore-cloud-netcore-startup-program"
+        },
+        {
+          "name": "Telnyx Startups Program",
+          "provider": "Telnyx",
+          "value_text": "$20,000 in AI credits",
+          "value_usd": 20000,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/telnyx-telnyx-startups-program"
+        },
+        {
+          "name": "Computer for Startups (DevRev)",
+          "provider": "DevRev",
+          "value_text": "Computer Pro free up to $10K in credits + 50% off your first annual plan",
+          "value_usd": 10000,
+          "eligibility": "VC / accelerator-backed",
+          "url": "https://startupperks.co/programs/devrev-devrev-for-startups"
+        },
+        {
+          "name": "Vinci startup credits",
+          "provider": "Vinci AI",
+          "value_text": "Two-week free trial with unlimited AI resolutions; up to $10,000 in AI credits",
+          "value_usd": 10000,
+          "eligibility": "No funding needed",
+          "url": "https://startupperks.co/programs/vinci-ai-startup-credits"
+        },
+        {
+          "name": "SendPulse Startup Grant",
+          "provider": "SendPulse",
+          "value_text": "$5,000 in SendPulse credits",
+          "value_usd": 5000,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/sendpulse-sendpulse-startup-grant"
+        },
+        {
+          "name": "AgentGrown Startup Program",
+          "provider": "AgentGrown",
+          "value_text": "Six months of Launch, free + up to $5,000 of additional usage",
+          "value_usd": 5000,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/agentgrown-startup-program"
+        },
+        {
+          "name": "Sentrup for Startups",
+          "provider": "Sentrup",
+          "value_text": "6 months 100% free of Suite Growth ($1,500 value)",
+          "value_usd": 1500,
+          "eligibility": "No funding needed",
+          "url": "https://startupperks.co/programs/sentrup-for-startups"
+        },
+        {
+          "name": "Amazon Ads New Seller Credit",
+          "provider": "Amazon Ads",
+          "value_text": "$50, $200, or $1,000 in Ad Credits depending on spend",
+          "value_usd": 1000,
+          "eligibility": "No funding needed",
+          "url": "https://startupperks.co/programs/amazon-ads-new-seller-credit"
+        }
+      ]
+    },
+    "AI & ML": {
+      "count": 321,
+      "top_10": [
+        {
+          "name": "Zoom AI Launchpad",
+          "provider": "Zoom",
+          "value_text": "Up to $150,000 in credits",
+          "value_usd": 150000,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/zoom-ai-launchpad"
+        },
+        {
+          "name": "Deepgram Startup Program",
+          "provider": "Deepgram",
+          "value_text": "Up to $100k Deepgram credits to build with Deepgram's powerful STT, TTS, voice agent capabilities; direct applicants' starter offer starts at $1,000 in free Startup Program credits, with opportunities to upgrade to tiers worth up to $100,000",
+          "value_usd": 100000,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/deepgram-startup-program"
+        },
+        {
+          "name": "Daytona Startup Program",
+          "provider": "Daytona",
+          "value_text": "Up to $100k in Daytona credits",
+          "value_usd": 100000,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/daytona-daytona-startup-program"
+        },
+        {
+          "name": "BytePlus AI Startups Accelerator",
+          "provider": "BytePlus",
+          "value_text": "Up to $100,000 USD in cloud coupons; $6.5K voice AI models credits & 10B+ tokens in LLM credits; $137K+ in cloud resource subsidies; 5+ AI-powered workshops",
+          "value_usd": 100000,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/byteplus-ai-startups-accelerator"
+        },
+        {
+          "name": "Logits Startup Program",
+          "provider": "Logits",
+          "value_text": "$5,000 to $100,000 in credits",
+          "value_usd": 100000,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/logits-startup-program"
+        },
+        {
+          "name": "Together AI Startup Accelerator",
+          "provider": "Together AI",
+          "value_text": "Up to $50K in free platform credits",
+          "value_usd": 50000,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/together-ai-startup-accelerator"
+        },
+        {
+          "name": "fal Startup Deals (a16z / Entrepreneur First partners)",
+          "provider": "fal",
+          "value_text": "Up to $50K credits",
+          "value_usd": 50000,
+          "eligibility": "Referral required",
+          "url": "https://startupperks.co/programs/fal-startup-deals-a16z-entrepreneur-first-partners"
+        },
+        {
+          "name": "Speechmatics Startup Program",
+          "provider": "Speechmatics",
+          "value_text": "Up to $50k in Speechmatics usage credits",
+          "value_usd": 50000,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/speechmatics-speechmatics-startup-program"
+        },
+        {
+          "name": "SCALE by GMI Cloud",
+          "provider": "GMI Cloud",
+          "value_text": "Up to $40K+ in Structured Credits",
+          "value_usd": 40000,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/gmi-cloud-scale-by-gmi-cloud"
+        },
+        {
+          "name": "Zep Emerging Program",
+          "provider": "Zep",
+          "value_text": "More than $40,000 in total discounts over the three-year term",
+          "value_usd": 40000,
+          "eligibility": "VC / accelerator-backed",
+          "url": "https://startupperks.co/programs/zep-emerging-program"
+        }
+      ]
+    },
+    "Developer Tools": {
+      "count": 590,
+      "top_10": [
+        {
+          "name": "Datadog for Startups",
+          "provider": "Datadog",
+          "value_text": "Up to $100k in credits",
+          "value_usd": 100000,
+          "eligibility": "VC / accelerator-backed",
+          "url": "https://startupperks.co/programs/datadog-for-startups"
+        },
+        {
+          "name": "Grafana Labs Startup Program",
+          "provider": "Grafana Labs",
+          "value_text": "$100,000 in credits + a guaranteed 20% discount from list prices after you deplete the credits or your 12 months are completed",
+          "value_usd": 100000,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/grafana-labs-startup-program"
+        },
+        {
+          "name": "Kong for Startups",
+          "provider": "Kong",
+          "value_text": "Up to $100,000 in Kong Konnect Plus credits, valid for 12 months + 50% off Kong Konnect Plus list pricing for 24 months",
+          "value_usd": 100000,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/kong-kong-for-startups"
+        },
+        {
+          "name": "Anchor Startup Program",
+          "provider": "Anchor Browser",
+          "value_text": "Up to $100,000 in credits, starting with up to $5,000",
+          "value_usd": 100000,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/anchor-browser-startup-program"
+        },
+        {
+          "name": "Dynatrace AI Observability for Startups (AWS Activate)",
+          "provider": "Dynatrace",
+          "value_text": "$100,000 of Dynatrace software in year one",
+          "value_usd": 100000,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/dynatrace-ai-observability-for-startups"
+        },
+        {
+          "name": "Confidence Early-Stage Startup Program",
+          "provider": "Confidence by Spotify",
+          "value_text": "Credits worth up to $75,000",
+          "value_usd": 75000,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/confidence-by-spotify-confidence-early-stage-startup-program"
+        },
+        {
+          "name": "Retool for Startups",
+          "provider": "Retool",
+          "value_text": "100% off for one year, value up to $60K",
+          "value_usd": 60000,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/retool-for-startups"
+        },
+        {
+          "name": "PostHog for Startups",
+          "provider": "PostHog",
+          "value_text": "$50,000 in PostHog credits, exclusive merch, and partner perks worth $12,000+",
+          "value_usd": 50000,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/posthog-for-startups"
+        },
+        {
+          "name": "Statsig for Startups",
+          "provider": "Statsig",
+          "value_text": "$50k in credits and 1B events; access to all features in the Statsig Enterprise tier for 12 months",
+          "value_usd": 50000,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/statsig-for-startups"
+        },
+        {
+          "name": "Viam for Startups",
+          "provider": "Viam",
+          "value_text": "$30K in Viam platform credits",
+          "value_usd": 30000,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/viam-viam-for-startups"
+        }
+      ]
+    },
+    "Productivity & SaaS": {
+      "count": 626,
+      "top_10": [
+        {
+          "name": "Notion for Startups",
+          "provider": "Notion",
+          "value_text": "Up to $12,000 in free Business Plan access with Notion AI included",
+          "value_usd": 12000,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/notion-for-startups"
+        },
+        {
+          "name": "Miro Startup Program",
+          "provider": "Miro",
+          "value_text": "Miro Business + Miro AI free, worth up to $12,000",
+          "value_usd": 12000,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/miro-startup-program"
+        },
+        {
+          "name": "Sanity Startup Program",
+          "provider": "Sanity",
+          "value_text": "1-year free access to Sanity's Growth plan (value up to $9000)",
+          "value_usd": 9000,
+          "eligibility": "VC / accelerator-backed",
+          "url": "https://startupperks.co/programs/sanity-startup-program"
+        },
+        {
+          "name": "ClickUp for Startups",
+          "provider": "ClickUp",
+          "value_text": "$3,000 in ClickUp credit with an upgraded Enterprise workspace",
+          "value_usd": 3000,
+          "eligibility": "VC / accelerator-backed",
+          "url": "https://startupperks.co/programs/clickup-for-startups"
+        },
+        {
+          "name": "Quartzy New Subscriber Program",
+          "provider": "Quartzy",
+          "value_text": "Up to $3,000 in Shop credit",
+          "value_usd": 3000,
+          "eligibility": "No funding needed",
+          "url": "https://startupperks.co/programs/quartzy-quartzy-new-subscriber-program"
+        },
+        {
+          "name": "Bubble via Microsoft for Startups",
+          "provider": "Bubble",
+          "value_text": "$3,000 of Bubble credits valid for six months",
+          "value_usd": 3000,
+          "eligibility": "Referral required",
+          "url": "https://startupperks.co/programs/bubble-bubble-via-microsoft-for-startups"
+        },
+        {
+          "name": "Airtable for Startups",
+          "provider": "Airtable",
+          "value_text": "$500 in free credit",
+          "value_usd": 500,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/airtable-for-startups"
+        },
+        {
+          "name": "SignWell for Startups",
+          "provider": "SignWell",
+          "value_text": "Up to $500 in SignWell credits, applicable to API and SaaS usage, plus early access to new features and direct implementation support",
+          "value_usd": 500,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/signwell-signwell-for-startups"
+        },
+        {
+          "name": "Stackby for Startups",
+          "provider": "Stackby",
+          "value_text": "$500 Stackby credits to apply for the Business plan",
+          "value_usd": 500,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/stackby-for-startups-credits"
+        },
+        {
+          "name": "Framer for Startups",
+          "provider": "Framer",
+          "value_text": "Free year of Framer Pro; save $360 instantly",
+          "value_usd": 360,
+          "eligibility": "VC / accelerator-backed",
+          "url": "https://startupperks.co/programs/framer-for-startups"
+        }
+      ]
+    },
+    "Security, Legal & HR": {
+      "count": 310,
+      "top_10": [
+        {
+          "name": "ComplyCube Startup Program",
+          "provider": "ComplyCube",
+          "value_text": "Up to $50,000 in platform credits, plus discounted pricing and guided onboarding",
+          "value_usd": 50000,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/complycube-complycube-startup-program"
+        },
+        {
+          "name": "WorkOS for Startups",
+          "provider": "WorkOS",
+          "value_text": "Up to $25K free plan",
+          "value_usd": 25000,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/workos-for-startups"
+        },
+        {
+          "name": "Twingate for Startups",
+          "provider": "Twingate",
+          "value_text": "Twingate Enterprise for Startups, free for a year for up to 50 users; worth up to $10,000",
+          "value_usd": 10000,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/twingate-for-startups"
+        },
+        {
+          "name": "JumpCloud for Startups (AWS Activate)",
+          "provider": "JumpCloud",
+          "value_text": "Up to $10,000 in JumpCloud credits",
+          "value_usd": 10000,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/jumpcloud-for-startups"
+        },
+        {
+          "name": "Gusto Payroll (New-Customer Free Months Promo)",
+          "provider": "Gusto",
+          "value_text": "3 months free + full-service onboarding, state tax registration services, and waived fees for broker integration (up to a $5,100 value)",
+          "value_usd": 5100,
+          "eligibility": "Referral required",
+          "url": "https://startupperks.co/programs/gusto-payroll-new-customer-free-months-promo"
+        },
+        {
+          "name": "LowerPlane for Startups",
+          "provider": "LowerPlane",
+          "value_text": "SOC 2 certification for $4,995; starting at $4,995/year",
+          "value_usd": 4995,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/lowerplane-lowerplane-for-startups"
+        },
+        {
+          "name": "YV Startup Program",
+          "provider": "Youverify",
+          "value_text": "Up to $2,000 free Youverify OS credits",
+          "value_usd": 2000,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/youverify-yv-startup-program"
+        },
+        {
+          "name": "Vanta for Startups",
+          "provider": "Vanta",
+          "value_text": "Save $1,000",
+          "value_usd": 1000,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/vanta-for-startups"
+        },
+        {
+          "name": "Capture The Bug Startup Program",
+          "provider": "Capture The Bug",
+          "value_text": "$1,000 in security-testing credits",
+          "value_usd": 1000,
+          "eligibility": "Any startup",
+          "url": "https://startupperks.co/programs/capture-the-bug-capture-the-bug-startup-program"
+        },
+        {
+          "name": "NYLE FedRAMP Gap Analysis: $1,000 Off for Startups",
+          "provider": "NYLE",
+          "value_text": "$1,000 off a FedRAMP gap analysis",
+          "value_usd": 1000,
+          "eligibility": "No funding needed",
+          "url": "https://startupperks.co/programs/nyle-gap-analysis-free-trial"
+        }
+      ]
+    }
+  }
+}
