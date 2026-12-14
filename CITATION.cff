@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "StartupPerks Open Dataset: Startup Credits, Perks and Deals"
+authors:
+  - name: "StartupPerks"
+    website: "https://startupperks.co"
+version: "2026-12-14"
+date-released: "2026-12-14"
+doi: "10.5281/zenodo.25199697"
+license: CC-BY-4.0
+url: "https://startupperks.co/data"
+repository: "https://huggingface.co/datasets/startupperks/startup-perks"
+keywords:
+  - startups
+  - startup credits
+  - cloud credits
+  - AI credits
+  - founders
+  - open data
