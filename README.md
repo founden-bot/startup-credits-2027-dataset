@@ -2,12 +2,19 @@
 
 Open, verifiable reference dataset of **3,156+ startup credit programs, cloud/AI grants, and SaaS discounts** maintained by [StartupPerks](https://startupperks.co). Every record links directly to its provider source page and verified terms on StartupPerks.
 
-- **Snapshot date:** 2026-12-14
+- **Snapshot date:** 2026-12-17
 - **Live directory & eligibility matcher:** https://startupperks.co
 - **MCP Server for AI Coding Agents:** https://startupperks.co/mcp-server
 - **LLM-ready index:** https://startupperks.co/llms.txt and https://startupperks.co/llms-full.txt
 - **2027 US Incorporation & Cloud/Banking Stack Guide:** https://startupperks.co/blog/delaware-c-corp-free-cloud-and-banking-stack-2027
 - **No-VC / Bootstrapped Founder Credits (2027):** https://startupperks.co/blog/no-vc-startup-credits-and-bootstrapped-founder-perks-2027
+- **Accounts to Open First by Jurisdiction (US, Forming US, Non-US):** https://startupperks.co/start
+- **January 2027 Startup Formation Stack (Day-1 to Day-30 Order):** https://startupperks.co/blog/january-2027-startup-accounts-and-credits-stack
+- **Best Startup Business Bank Accounts & Perks (2027):** https://startupperks.co/blog/startup-business-banking-perks-2027
+- **Startup Payroll & Global EOR Stack for Q1 2027:** https://startupperks.co/blog/global-startup-payroll-eor-stack-2027
+- **Q1 2027 Startup CRM, Email & Outbound Sales Stack:** https://startupperks.co/blog/q1-2027-startup-crm-sales-outbound-stack
+- **Interactive 2027 Startup Credit Stack Builder:** https://startupperks.co/tools/startup-credit-stack-builder
+- **2027 Startup Burn & Free Credits Stack Calculator:** https://startupperks.co/stack-calculator
 
 ## Citable Copies (DOIs) and Hugging Face Datasets
 
