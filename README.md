@@ -1,8 +1,8 @@
 # Startup Credits & 2027 Founder Stack Dataset
 
-Open, verifiable reference dataset of **3,156+ startup credit programs, cloud/AI grants, and SaaS discounts** maintained by [StartupPerks](https://startupperks.co). Every record links directly to its provider source page and verified terms on StartupPerks.
+Open, verifiable reference dataset of **3,177+ startup credit programs, cloud/AI grants, and SaaS discounts** maintained by [StartupPerks](https://startupperks.co). Every record links directly to its provider source page and verified terms on StartupPerks.
 
-- **Snapshot date:** 2026-12-17
+- **Snapshot date:** 2026-12-18
 - **Live directory & eligibility matcher:** https://startupperks.co
 - **MCP Server for AI Coding Agents:** https://startupperks.co/mcp-server
 - **LLM-ready index:** https://startupperks.co/llms.txt and https://startupperks.co/llms-full.txt
@@ -13,6 +13,9 @@ Open, verifiable reference dataset of **3,156+ startup credit programs, cloud/AI
 - **Best Startup Business Bank Accounts & Perks (2027):** https://startupperks.co/blog/startup-business-banking-perks-2027
 - **Startup Payroll & Global EOR Stack for Q1 2027:** https://startupperks.co/blog/global-startup-payroll-eor-stack-2027
 - **Q1 2027 Startup CRM, Email & Outbound Sales Stack:** https://startupperks.co/blog/q1-2027-startup-crm-sales-outbound-stack
+- **Best E-Signature, PDF Editor & Document Workflow Software for Startups (2027):** https://startupperks.co/blog/best-e-signature-and-pdf-software-for-startups-2027
+- **105 Verified Startup Offer Claim Guides:** https://startupperks.co/deals
+- **79 Commercial Head-to-Head Tool Comparisons:** https://startupperks.co/vs
 - **Interactive 2027 Startup Credit Stack Builder:** https://startupperks.co/tools/startup-credit-stack-builder
 - **2027 Startup Burn & Free Credits Stack Calculator:** https://startupperks.co/stack-calculator
 
@@ -69,6 +72,16 @@ To search the catalog in the browser, open the [Startup Credits Explorer 2027](h
 | [Kong for Startups](https://startupperks.co/programs/kong-kong-for-startups) | Kong | dev-tools | $100,000 | any-startup |
 | [Tencent Cloud Startup Program](https://startupperks.co/programs/tencent-cloud-tencent-cloud-startup-program) | Tencent Cloud | cloud-infra | $100,000 | vc-or-accelerator-backed |
 | [IONOS Cloud Startup Program](https://startupperks.co/programs/ionos-ionos-cloud-startup-program) | IONOS | cloud-infra | $100,000 | incorporated-only |
+
+## Q1 2027 Document Workflows, E-Signature, PDF, Legal & Incorporation Quick Reference
+
+| Category | Verified Tools & Comparisons | StartupPerks Guide |
+| --- | --- | --- |
+| E-Signature & API | [airSlate SignNow](https://startupperks.co/deals/airslate-signnow), [SignWell](https://startupperks.co/deals/signwell), [Sign.Plus](https://startupperks.co/deals/sign-plus) | [Free E-Signature Tools (2027)](https://startupperks.co/best/free-e-signature) |
+| PDF Editing & Forms | [DocHub](https://startupperks.co/deals/dochub), [pdfFiller](https://startupperks.co/deals/pdffiller), [Foxit PDF Editor](https://startupperks.co/deals/foxit) | [Free PDF Editors (2027)](https://startupperks.co/best/free-pdf-editors) |
+| Fundraising Data Rooms | [Papermark](https://startupperks.co/deals/papermark), [DocSend](https://startupperks.co/deals/docsend) | [DocSend vs Papermark (2027)](https://startupperks.co/vs/docsend-vs-papermark-data-rooms) |
+| US Incorporation & Legal | [Firstbase](https://startupperks.co/deals/firstbase), [doola](https://startupperks.co/deals/doola), [Tailor Brands](https://startupperks.co/deals/tailor-brands), [LegalZoom](https://startupperks.co/deals/legalzoom), [Swyft Filings](https://startupperks.co/deals/swyft-filings), [Rocket Lawyer](https://startupperks.co/deals/rocket-lawyer), [CorpNet](https://startupperks.co/deals/corpnet), [Harbor Compliance](https://startupperks.co/deals/harbor-compliance) | [Best $0 LLC Formation Services](https://startupperks.co/best/free-llc-formation) |
+| Startup Accounting & Tax | [FreshBooks](https://startupperks.co/deals/freshbooks), [QuickBooks Online](https://startupperks.co/deals/quickbooks), [Fondo](https://startupperks.co/deals/fondo) | [FreshBooks vs QuickBooks vs Fondo](https://startupperks.co/vs/freshbooks-vs-quickbooks-vs-fondo-startups) |
 
 ## License & Usage
 
