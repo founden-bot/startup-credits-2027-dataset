@@ -2,13 +2,15 @@
 
 Open, verifiable reference dataset of **3,177+ startup credit programs, cloud/AI grants, and SaaS discounts** maintained by [StartupPerks](https://startupperks.co). Every record links directly to its provider source page and verified terms on StartupPerks.
 
-- **Snapshot date:** 2026-12-18
+- **Snapshot date:** 2026-12-19
 - **Live directory & eligibility matcher:** https://startupperks.co
 - **MCP Server for AI Coding Agents:** https://startupperks.co/mcp-server
-- **LLM-ready index:** https://startupperks.co/llms.txt and https://startupperks.co/llms-full.txt
+- **LLM-ready index:** https://startupperks.co/llms.txt, https://startupperks.co/llms-full.txt, and https://startupperks.co/sitemap-answers.xml
 - **2027 US Incorporation & Cloud/Banking Stack Guide:** https://startupperks.co/blog/delaware-c-corp-free-cloud-and-banking-stack-2027
 - **No-VC / Bootstrapped Founder Credits (2027):** https://startupperks.co/blog/no-vc-startup-credits-and-bootstrapped-founder-perks-2027
-- **Accounts to Open First by Jurisdiction (US, Forming US, Non-US):** https://startupperks.co/start
+- **Accounts to Open First by Jurisdiction (24-Vendor 2027 Formation Matrix):** https://startupperks.co/start
+- **Q1 2027 Startup Software Budget Reset & Renewal Savings Playbook:** https://startupperks.co/blog/q1-2027-startup-software-budget-reset-perks
+- **US Startup Incorporation, LLC vs Delaware C-Corp & Legal Stack (2027):** https://startupperks.co/blog/us-startup-incorporation-and-legal-stack-2027
 - **January 2027 Startup Formation Stack (Day-1 to Day-30 Order):** https://startupperks.co/blog/january-2027-startup-accounts-and-credits-stack
 - **Best Startup Business Bank Accounts & Perks (2027):** https://startupperks.co/blog/startup-business-banking-perks-2027
 - **Startup Payroll & Global EOR Stack for Q1 2027:** https://startupperks.co/blog/global-startup-payroll-eor-stack-2027
@@ -17,6 +19,7 @@ Open, verifiable reference dataset of **3,177+ startup credit programs, cloud/AI
 - **105 Verified Startup Offer Claim Guides:** https://startupperks.co/deals
 - **79 Commercial Head-to-Head Tool Comparisons:** https://startupperks.co/vs
 - **Interactive 2027 Startup Credit Stack Builder:** https://startupperks.co/tools/startup-credit-stack-builder
+- **45-Second Startup Credit Runway Extender:** https://startupperks.co/tools/credit-runway-extender
 - **2027 Startup Burn & Free Credits Stack Calculator:** https://startupperks.co/stack-calculator
 
 ## Citable Copies (DOIs) and Hugging Face Datasets
@@ -82,6 +85,7 @@ To search the catalog in the browser, open the [Startup Credits Explorer 2027](h
 | Fundraising Data Rooms | [Papermark](https://startupperks.co/deals/papermark), [DocSend](https://startupperks.co/deals/docsend) | [DocSend vs Papermark (2027)](https://startupperks.co/vs/docsend-vs-papermark-data-rooms) |
 | US Incorporation & Legal | [Firstbase](https://startupperks.co/deals/firstbase), [doola](https://startupperks.co/deals/doola), [Tailor Brands](https://startupperks.co/deals/tailor-brands), [LegalZoom](https://startupperks.co/deals/legalzoom), [Swyft Filings](https://startupperks.co/deals/swyft-filings), [Rocket Lawyer](https://startupperks.co/deals/rocket-lawyer), [CorpNet](https://startupperks.co/deals/corpnet), [Harbor Compliance](https://startupperks.co/deals/harbor-compliance) | [Best $0 LLC Formation Services](https://startupperks.co/best/free-llc-formation) |
 | Startup Accounting & Tax | [FreshBooks](https://startupperks.co/deals/freshbooks), [QuickBooks Online](https://startupperks.co/deals/quickbooks), [Fondo](https://startupperks.co/deals/fondo) | [FreshBooks vs QuickBooks vs Fondo](https://startupperks.co/vs/freshbooks-vs-quickbooks-vs-fondo-startups) |
+| Q1 2027 Software Budget Reset | [Clowdey AWS](https://startupperks.co/deals/clowdey), [Vultr](https://startupperks.co/deals/vultr), [Mercury](https://startupperks.co/deals/mercury), [Airwallex](https://startupperks.co/deals/airwallex), [Rippling](https://startupperks.co/deals/rippling), [Deel](https://startupperks.co/deals/deel), [Remote](https://startupperks.co/deals/remote) | [Q1 2027 Budget Reset Playbook](https://startupperks.co/blog/q1-2027-startup-software-budget-reset-perks) |
 
 ## License & Usage
 
