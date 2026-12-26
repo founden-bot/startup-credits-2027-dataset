@@ -54,3 +54,10 @@ CC BY 4.0 (attribution to https://startupperks.co).
 - **Startup Credits Open to Bootstrapped Founders 2027 ($0 VC Required):** https://doi.org/10.5281/zenodo.25652556
 - **AI, GPU and Cloud Credits for Startups 2027:** https://doi.org/10.5281/zenodo.25652611
 - **Full Q1 2027 Open Dataset & Benchmarks:** https://doi.org/10.5281/zenodo.25645496
+
+
+## Verified Q1 2027 High-Impact Founder Stack & Document Renewal Pages
+
+- **1099-NEC ($2,000 threshold, Feb 1) & E-Sign / Data Room Renewals:** [DocHub](https://startupperks.co/programs/dochub-free-plan?utm_source=github&utm_medium=referral&utm_campaign=q1-2027-dataset), [pdfFiller](https://startupperks.co/programs/pdffiller-free-trial?utm_source=github&utm_medium=referral&utm_campaign=q1-2027-dataset), [SignNow](https://startupperks.co/programs/signnow-free-trial?utm_source=github&utm_medium=referral&utm_campaign=q1-2027-dataset), [Papermark](https://startupperks.co/programs/papermark-data-rooms-free-trial?utm_source=github&utm_medium=referral&utm_campaign=q1-2027-dataset) ([Calculator](https://startupperks.co/document-renewals?utm_source=github&utm_medium=referral&utm_campaign=q1-2027-dataset))
+- **Cards, Payroll, Newsletter & Partner Ops:** [Navan](https://startupperks.co/programs/navan-business-free?utm_source=github&utm_medium=referral&utm_campaign=q1-2027-dataset), [Kit](https://startupperks.co/programs/kit-free-plan?utm_source=github&utm_medium=referral&utm_campaign=q1-2027-dataset), [PartnerStack](https://startupperks.co/programs/partnerstack-partnerstack-for-startups?utm_source=github&utm_medium=referral&utm_campaign=q1-2027-dataset), [Rippling](https://startupperks.co/programs/rippling-for-startups-months-free-promo?utm_source=github&utm_medium=referral&utm_campaign=q1-2027-dataset), [Mercury](https://startupperks.co/programs/mercury-business-banking-new-account-cash-bonus?utm_source=github&utm_medium=referral&utm_campaign=q1-2027-dataset)
+- **Book a Q1 2027 Sponsor Placement ($250 / 30 days self-serve):** https://startupperks.co/sponsor?utm_source=github&utm_medium=referral&utm_campaign=q1-2027-dataset
