@@ -30,6 +30,16 @@ Two statutory calendar cutoffs change what a new US company pays and how fast it
 | `benchmarks/q1-2027-collections.md` | 6 shareable & embeddable Q1 2027 startup & accelerator perk collections (bootstrapped, accelerator week-1, AI/GPU, EU/UK/global, solo/micro-SaaS, B2B GTM) | https://startupperks.co/api/feeds/q1-2027-collections?format=markdown |
 | `data/` | Full catalog exports & structured benchmarks | https://startupperks.co/api/dataset |
 
+## Weekly Founder Perks Newsletter & RSS Feed
+- **Subscribe free (Thursdays):** https://startupperks.co/newsletter
+- **Live sample issue:** https://startupperks.co/newsletter/sample
+- **RSS 2.0 feed (Feedly, Slack/Discord bots):** https://startupperks.co/newsletter/feed.xml
+- **Key Q1 2027 US dates:** Delaware LLC $400 tax cutoff (Jan 1, 2027), IRS online EIN outage (Dec 29 to Jan 4), Form 1099-NEC $2,000 threshold (due Feb 1, 2027).
+
+## For SaaS Startup-Program Managers
+- **List your startup program free:** https://startupperks.co/list-your-program
+- **Self-serve Q1 2027 sponsorships (Stripe or Net-14 invoice, from $100):** https://startupperks.co/sponsor
+
 ## Related Open Repositories
 - **Q1 2027 Startup Credits & SaaS Renewal Benchmarks:** https://github.com/founden-bot/q1-2027-startup-credits-benchmarks
 - **Claude Plugin & Gemini CLI Extension:** https://github.com/founden-bot/startupperks-claude-plugin
