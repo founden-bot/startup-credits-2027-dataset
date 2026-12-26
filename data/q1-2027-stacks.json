@@ -1,0 +1,2473 @@
+{
+  "schema_version": "2027.1",
+  "name": "StartupPerks Q1 2027 Startup Stack Savings & Renewal Feed",
+  "description": "Structured Q1 2027 startup software savings and SaaS renewal alternatives across accounting and incorporation, cloud and hosting, CRM and email, AI developer tools, payroll/ops, and security. Every offer cites the provider's official page and separates self-serve relief from approval-dependent credits and spend-matched bonuses.",
+  "source": "https://startupperks.co",
+  "calculator_url": "https://startupperks.co/stack-calculator",
+  "renewal_calculator_url": "https://startupperks.co/stack-calculator?mode=renewal",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Data from StartupPerks (https://startupperks.co), licensed CC BY 4.0.",
+  "disclosure": "Some of the links are from our partners. We might earn a commission if you click one.",
+  "generated_at": "2026-12-26T04:25:18.499Z",
+  "last_verified": "2026-12-26T03:22:48.587Z",
+  "track_count": 6,
+  "offer_count": 76,
+  "tracks": [
+    {
+      "id": "accounting",
+      "label": "Accounting, tax & incorporation",
+      "budget_hint": "US formation, registered agent, bookkeeping, sales tax, and R&D filings",
+      "offer_count": 10,
+      "offers": [
+        {
+          "id": "fondo-startup-bookkeeping-tax-credits",
+          "provider": "Fondo",
+          "provider_slug": "fondo",
+          "program_name": "Fondo Startup Bookkeeping & TaxPass",
+          "category": "accounting",
+          "category_label": "Accounting, tax & incorporation",
+          "budget_tier": "direct",
+          "condition": "Bookkeeping + R&D credit",
+          "value_text": "Paid accounting",
+          "terms_summary": "All-in-one Delaware C-Corp bookkeeping, annual corporate tax filing (TaxPass), and IRS Form 6765 R&D payroll tax credit recovery for US startups with no long-term contracts.",
+          "eligibility": "US companies buying tax or bookkeeping services",
+          "stages": [
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://www.fondo.com/pricing",
+          "last_verified": "2026-12-19T00:00:00.000Z",
+          "program_url": "https://startupperks.co/programs/fondo-startup-bookkeeping-tax-credits",
+          "claim_url": "https://startupperks.co/go/fondo",
+          "deal_guide_url": "https://startupperks.co/deals/fondo"
+        },
+        {
+          "id": "numeral-startupperks-20-off",
+          "provider": "Numeral",
+          "provider_slug": "numeral",
+          "program_name": "Numeral startup offer",
+          "category": "accounting",
+          "category_label": "Accounting, tax & incorporation",
+          "budget_tier": "direct",
+          "condition": "20% off 1st year",
+          "value_text": "20% off registrations and filings (first year)",
+          "terms_summary": "Free ongoing US sales-tax nexus monitoring plus 20% off Numeral registrations and tax filings for your first year (regular per-filing pricing applies after year 1).",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://www.numeral.com/partner/startupperks",
+          "last_verified": "2026-11-17T00:00:00.000Z",
+          "program_url": "https://startupperks.co/programs/numeral-startupperks-20-off",
+          "claim_url": "https://startupperks.co/go/numeral",
+          "deal_guide_url": "https://startupperks.co/deals/numeral"
+        },
+        {
+          "id": "dext-free-trial",
+          "provider": "Dext",
+          "provider_slug": "dext",
+          "program_name": "Dext 14-day free trial",
+          "category": "accounting",
+          "category_label": "Accounting, tax & incorporation",
+          "budget_tier": "direct",
+          "condition": "Self-serve (14-day trial)",
+          "value_text": "14-day free trial, no card",
+          "terms_summary": "Automated receipt and invoice capture that syncs directly to accounting software. Starts with a 14-day free trial with no credit card required, then a paid plan.",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://dext.com/us/business/pricing",
+          "last_verified": "2026-12-25T17:20:25.805Z",
+          "program_url": "https://startupperks.co/programs/dext-free-trial",
+          "claim_url": "https://startupperks.co/go/dext",
+          "deal_guide_url": "https://startupperks.co/deals/dext"
+        },
+        {
+          "id": "firstbase-free-credits",
+          "provider": "Firstbase",
+          "provider_slug": "firstbase",
+          "program_name": "Firstbase formation offer (formation on us)",
+          "category": "accounting",
+          "category_label": "Accounting, tax & incorporation",
+          "budget_tier": "spend_required",
+          "condition": "Needs $299/yr agent",
+          "value_text": "Formation on us (state fee only)",
+          "terms_summary": "Waives the $99 Start US company formation fee (code StartupPerks), so you pay state filing fees plus the required registered agent (Firstbase Agent from $299/yr).",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://www.firstbase.io/start",
+          "last_verified": "2026-12-25T18:22:01.954Z",
+          "program_url": "https://startupperks.co/programs/firstbase-free-credits",
+          "claim_url": "https://startupperks.co/go/firstbase",
+          "deal_guide_url": "https://startupperks.co/deals/firstbase"
+        },
+        {
+          "id": "doola-us-company-formation",
+          "provider": "doola",
+          "provider_slug": "doola",
+          "program_name": "doola US LLC or C-Corp formation for founders anywhere",
+          "category": "accounting",
+          "category_label": "Accounting, tax & incorporation",
+          "budget_tier": "direct",
+          "condition": "30-day bookkeeping trial",
+          "value_text": "30-day bookkeeping trial",
+          "terms_summary": "Forms a US LLC or Delaware C-Corp for US and international founders (no SSN required) with EIN, registered agent, and a 30-day free Pulse bookkeeping trial ($300/yr after).",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://www.doola.com/pricing/",
+          "last_verified": "2026-12-25T06:21:40.495Z",
+          "program_url": "https://startupperks.co/programs/doola-us-company-formation",
+          "claim_url": "https://startupperks.co/go/doola",
+          "deal_guide_url": "https://startupperks.co/deals/doola"
+        },
+        {
+          "id": "quickbooks-online-50-off-3-months",
+          "provider": "QuickBooks (Intuit)",
+          "provider_slug": "quickbooks",
+          "program_name": "QuickBooks Online: 50% off for 6 months",
+          "category": "accounting",
+          "category_label": "Accounting, tax & incorporation",
+          "budget_tier": "spend_required",
+          "condition": "Needs 6-mo paid plan",
+          "value_text": "50% off for 6 months",
+          "terms_summary": "50% off the first 6 months of a paid QuickBooks Online plan (new customers only; free trials not eligible; regular monthly price from month 7, no annual contract).",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://quickbooks.intuit.com/pricing/",
+          "last_verified": "2026-12-10T00:00:00.000Z",
+          "program_url": "https://startupperks.co/programs/quickbooks-online-50-off-3-months",
+          "claim_url": "https://startupperks.co/go/quickbooks",
+          "deal_guide_url": "https://startupperks.co/deals/quickbooks"
+        },
+        {
+          "id": "tailor-brands-0-llc-formation",
+          "provider": "Tailor Brands",
+          "provider_slug": "tailor-brands",
+          "program_name": "$0 LLC Formation",
+          "category": "accounting",
+          "category_label": "Accounting, tax & incorporation",
+          "budget_tier": "direct",
+          "condition": "$0 + state fees",
+          "value_text": "LLC formation from $0 + state fees",
+          "terms_summary": "Forms a US LLC on the Tailor Brands Lite plan for $0 service fee plus state filing fees (optional compliance and add-on plans priced separately).",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://www.tailorbrands.com/llc-formation",
+          "last_verified": "2026-12-25T06:21:35.865Z",
+          "program_url": "https://startupperks.co/programs/tailor-brands-0-llc-formation",
+          "claim_url": "https://startupperks.co/go/tailor-brands",
+          "deal_guide_url": "https://startupperks.co/deals/tailor-brands"
+        },
+        {
+          "id": "harbor-compliance-harbor-compliance-filings",
+          "provider": "Harbor Compliance",
+          "provider_slug": "harbor-compliance",
+          "program_name": "Harbor Compliance Filings",
+          "category": "accounting",
+          "category_label": "Accounting, tax & incorporation",
+          "budget_tier": "spend_required",
+          "condition": "$60 off 1st year",
+          "value_text": "$60 off first year",
+          "terms_summary": "$60 off your first year of Harbor Compliance registered agent or business filing services with multi-state compliance coverage.",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://www.harborcompliance.com/registered-agent-service",
+          "last_verified": "2026-12-25T18:22:02.636Z",
+          "program_url": "https://startupperks.co/programs/harbor-compliance-harbor-compliance-filings",
+          "claim_url": "https://startupperks.co/go/harbor-compliance",
+          "deal_guide_url": "https://startupperks.co/deals/harbor-compliance"
+        },
+        {
+          "id": "legalzoom-legalzoom-basic-llc-0",
+          "provider": "LegalZoom",
+          "provider_slug": "legalzoom",
+          "program_name": "LegalZoom Basic LLC ($0)",
+          "category": "accounting",
+          "category_label": "Accounting, tax & incorporation",
+          "budget_tier": "direct",
+          "condition": "$0 + state fees",
+          "value_text": "$0 basic LLC formation (plus state fees)",
+          "terms_summary": "LegalZoom Basic LLC formation at $0 service fee plus mandatory state filing fees for new US business registrations.",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://www.legalzoom.com/business/business-formation/llc-overview.html",
+          "last_verified": "2026-12-25T04:21:52.705Z",
+          "program_url": "https://startupperks.co/programs/legalzoom-legalzoom-basic-llc-0",
+          "claim_url": "https://startupperks.co/go/legalzoom",
+          "deal_guide_url": "https://startupperks.co/deals/legalzoom"
+        },
+        {
+          "id": "clemta-startupperks-discount",
+          "provider": "Clemta",
+          "provider_slug": "clemta",
+          "program_name": "Clemta 10% off with code STARTUPPERKS",
+          "category": "accounting",
+          "category_label": "Accounting, tax & incorporation",
+          "budget_tier": "spend_required",
+          "condition": "10% off (STARTUPPERKS)",
+          "value_text": "10% off (code STARTUPPERKS)",
+          "terms_summary": "Remote US LLC and C-Corp formation, EIN, registered agent, business address, bookkeeping, and tax filings for global founders. Code STARTUPPERKS takes 10% off at checkout.",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://clemta.com/pricing/",
+          "last_verified": "2026-10-20T18:00:18.048Z",
+          "program_url": "https://startupperks.co/programs/clemta-startupperks-discount",
+          "claim_url": "https://startupperks.co/go/clemta",
+          "deal_guide_url": "https://startupperks.co/deals/clemta"
+        }
+      ]
+    },
+    {
+      "id": "cloud",
+      "label": "Cloud & hosting",
+      "budget_hint": "Servers, AWS credits, managed cloud, and static deploys",
+      "offer_count": 10,
+      "offers": [
+        {
+          "id": "clowdey-aws-credits",
+          "provider": "Clowdey",
+          "provider_slug": "clowdey",
+          "program_name": "AWS credits through Clowdey",
+          "category": "cloud",
+          "category_label": "Cloud & hosting",
+          "budget_tier": "approval",
+          "condition": "Needs AWS approval",
+          "value_text": "$25K in AWS credits, up to $100K",
+          "terms_summary": "Clowdey applies for AWS credits on a startup's behalf: $25K for Pre-seed startups, and up to $100K for eligible funded startups. The $25K route needs no investor; the $100K route requires institutional funding. Free for founders. Credits are subject to AWS approval. Securing credits requires joining Clowdey's AWS Organization.",
+          "eligibility": "Any startup",
+          "stages": [
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://clowdey.ai/pricing",
+          "last_verified": "2026-12-25T11:22:07.997Z",
+          "program_url": "https://startupperks.co/programs/clowdey-aws-credits",
+          "claim_url": "https://startupperks.co/go/clowdey",
+          "deal_guide_url": "https://startupperks.co/deals/clowdey"
+        },
+        {
+          "id": "vultr-digital-startup-program",
+          "provider": "Vultr",
+          "provider_slug": "vultr",
+          "program_name": "Vultr Digital Startup Program",
+          "category": "cloud",
+          "category_label": "Cloud & hosting",
+          "budget_tier": "approval",
+          "condition": "Series A+ approval",
+          "value_text": "Up to $100K credits + up to 35% discount",
+          "terms_summary": "Up to $100,000 in migration credits plus up to 35% long-term discounts. Requires recent Series A to E financing, last 6 months of cloud invoices, and agreeing to be a public reference.",
+          "eligibility": "Recently funded Series A to E startups with six months of cloud invoices",
+          "stages": [
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://discover.vultr.com/startup-program",
+          "last_verified": "2026-12-25T15:20:25.413Z",
+          "program_url": "https://startupperks.co/programs/vultr-digital-startup-program",
+          "claim_url": "https://startupperks.co/go/vultr",
+          "deal_guide_url": "https://startupperks.co/deals/vultr"
+        },
+        {
+          "id": "vultr-new-customer-credit",
+          "provider": "Vultr",
+          "provider_slug": "vultr",
+          "program_name": "Vultr New Customer Credit",
+          "category": "cloud",
+          "category_label": "Cloud & hosting",
+          "budget_tier": "spend_required",
+          "condition": "Needs $100 deposit",
+          "value_text": "Up to $300 free credit with a promo code",
+          "terms_summary": "New Vultr accounts can claim a dollar-for-dollar match on their first deposit up to $100 (or $200 to $300 promo credit on select products). Card or PayPal required; credits expire.",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://www.vultr.com/coupons/",
+          "last_verified": "2026-10-27T00:00:00.000Z",
+          "program_url": "https://startupperks.co/programs/vultr-new-customer-credit",
+          "claim_url": "https://startupperks.co/go/vultr",
+          "deal_guide_url": "https://startupperks.co/deals/vultr"
+        },
+        {
+          "id": "upcloud-free-trial-credits",
+          "provider": "UpCloud",
+          "provider_slug": "upcloud",
+          "program_name": "UpCloud trial with $250 credit",
+          "category": "cloud",
+          "category_label": "Cloud & hosting",
+          "budget_tier": "direct",
+          "condition": "Self-serve (14-day trial)",
+          "value_text": "$250 free credit for 14 days",
+          "terms_summary": "New UpCloud accounts receive $250 in free cloud credits for 14 days (servers, managed databases, Kubernetes). Credit expires after 14 days; paid servers start at EUR 3/mo.",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://upcloud.com/global/affiliate-program/",
+          "last_verified": "2026-12-25T16:20:48.869Z",
+          "program_url": "https://startupperks.co/programs/upcloud-free-trial-credits",
+          "claim_url": "https://startupperks.co/go/upcloud",
+          "deal_guide_url": "https://startupperks.co/deals/upcloud"
+        },
+        {
+          "id": "servebolt-servebolt-startup-program",
+          "provider": "Servebolt",
+          "provider_slug": "servebolt",
+          "program_name": "Servebolt Startup Program",
+          "category": "cloud",
+          "category_label": "Cloud & hosting",
+          "budget_tier": "approval",
+          "condition": "Startup approval (50% off)",
+          "value_text": "50% off Pro and up for 1 year",
+          "terms_summary": "50% off Servebolt Pro and higher managed PHP/WordPress/WooCommerce hosting plans for 1 year for early-stage startups (<3 years old, <= EUR 500K annual revenue).",
+          "eligibility": "Any startup",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://servebolt.com/solutions/startups/",
+          "last_verified": "2026-12-25T17:21:27.247Z",
+          "program_url": "https://startupperks.co/programs/servebolt-servebolt-startup-program",
+          "claim_url": "https://startupperks.co/go/servebolt?p=servebolt-servebolt-startup-program",
+          "deal_guide_url": "https://startupperks.co/deals/servebolt"
+        },
+        {
+          "id": "wordpress-com-free-plan",
+          "provider": "WordPress.com",
+          "provider_slug": "wordpress-com",
+          "program_name": "WordPress.com Free plan",
+          "category": "cloud",
+          "category_label": "Cloud & hosting",
+          "budget_tier": "direct",
+          "condition": "Self-serve free tier",
+          "value_text": "Free plan (1 GB, unlimited pages)",
+          "terms_summary": "Managed WordPress.com Free plan (1 GB storage, unlimited pages) with instant upgrade path to Personal, Premium, or Business plans.",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://wordpress.com/pricing/",
+          "last_verified": "2026-12-12T00:00:00.000Z",
+          "program_url": "https://startupperks.co/programs/wordpress-com-free-plan",
+          "claim_url": "https://startupperks.co/go/wordpress-com",
+          "deal_guide_url": null
+        },
+        {
+          "id": "seenode-free-static-sites-and-trial",
+          "provider": "Seenode",
+          "provider_slug": "seenode",
+          "program_name": "seenode free static hosting and 7-day trial",
+          "category": "cloud",
+          "category_label": "Cloud & hosting",
+          "budget_tier": "direct",
+          "condition": "Free static + 7d app trial",
+          "value_text": "Free static sites + 7-day app trial",
+          "terms_summary": "Always-free static website hosting plus a 7-day no-card free trial of a Basic web app and Basic database on predictable fixed monthly pricing.",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://seenode.com/docs/reference/pricing",
+          "last_verified": "2026-12-25T07:20:51.859Z",
+          "program_url": "https://startupperks.co/programs/seenode-free-static-sites-and-trial",
+          "claim_url": "https://startupperks.co/go/seenode",
+          "deal_guide_url": "https://startupperks.co/deals/seenode"
+        },
+        {
+          "id": "cloudways-free-trial",
+          "provider": "Cloudways",
+          "provider_slug": "cloudways",
+          "program_name": "Cloudways Free Trial",
+          "category": "cloud",
+          "category_label": "Cloud & hosting",
+          "budget_tier": "direct",
+          "condition": "Self-serve (no card)",
+          "value_text": "3-day free trial, no card",
+          "terms_summary": "Managed cloud hosting across DigitalOcean, Vultr, and Linode with a no-card free trial (3 days on Autonomous, 5 days on Flexible).",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://www.cloudways.com/en/pricing.php",
+          "last_verified": "2026-12-05T00:00:00.000Z",
+          "program_url": "https://startupperks.co/programs/cloudways-free-trial",
+          "claim_url": "https://startupperks.co/go/cloudways?p=cloudways-free-trial",
+          "deal_guide_url": "https://startupperks.co/deals/cloudways"
+        },
+        {
+          "id": "netlify-free-plan",
+          "provider": "Netlify",
+          "provider_slug": "netlify",
+          "program_name": "Netlify Free plan",
+          "category": "cloud",
+          "category_label": "Cloud & hosting",
+          "budget_tier": "direct",
+          "condition": "Self-serve",
+          "value_text": "Free plan (300 credits a month)",
+          "terms_summary": "$0/mo Starter plan with 300 monthly credits that renew every month and stop at plan limits instead of charging overages.",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://www.netlify.com/pricing/",
+          "last_verified": "2026-12-17T03:01:40.604Z",
+          "program_url": "https://startupperks.co/programs/netlify-free-plan",
+          "claim_url": "https://startupperks.co/go/netlify",
+          "deal_guide_url": "https://startupperks.co/deals/netlify"
+        },
+        {
+          "id": "railway-free-plan",
+          "provider": "Railway",
+          "provider_slug": "railway",
+          "program_name": "Railway Free plan",
+          "category": "cloud",
+          "category_label": "Cloud & hosting",
+          "budget_tier": "direct",
+          "condition": "Self-serve",
+          "value_text": "Free plan ($5/mo credit + free static sites)",
+          "terms_summary": "$0/mo plan includes $5/mo recurring usage credit (resets monthly, no rollover) and free static sites. Containers sleep after 5 to 10 minutes idle (1 project, up to 3 services).",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://docs.railway.com/pricing/free-plan",
+          "last_verified": "2026-12-13T00:00:00.000Z",
+          "program_url": "https://startupperks.co/programs/railway-free-plan",
+          "claim_url": "https://startupperks.co/go/railway",
+          "deal_guide_url": "https://startupperks.co/deals/railway"
+        }
+      ]
+    },
+    {
+      "id": "crm",
+      "label": "CRM, email & outbound",
+      "budget_hint": "Sales CRM, business email, newsletters, shared inbox, and outbound",
+      "offer_count": 17,
+      "offers": [
+        {
+          "id": "amplemarket-free-trial",
+          "provider": "Amplemarket",
+          "provider_slug": "amplemarket",
+          "program_name": "Amplemarket free trial",
+          "category": "crm",
+          "category_label": "CRM, email & outbound",
+          "budget_tier": "direct",
+          "condition": "Free trial (all plans)",
+          "value_text": "Free trial on every plan",
+          "terms_summary": "AI outbound sales platform (B2B contact data, intent signals, multichannel sequences, and Duo AI agents) with a free trial on every plan (business email required).",
+          "eligibility": "No funding needed",
+          "stages": [
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://www.amplemarket.com/pricing",
+          "last_verified": "2026-12-25T06:21:38.276Z",
+          "program_url": "https://startupperks.co/programs/amplemarket-free-trial",
+          "claim_url": "https://startupperks.co/go/amplemarket",
+          "deal_guide_url": "https://startupperks.co/deals/amplemarket"
+        },
+        {
+          "id": "keap-free-trial",
+          "provider": "Keap",
+          "provider_slug": "keap",
+          "program_name": "Keap free trial",
+          "category": "crm",
+          "category_label": "CRM, email & outbound",
+          "budget_tier": "direct",
+          "condition": "Free trial, no card",
+          "value_text": "Free trial, no card",
+          "terms_summary": "CRM with marketing automation, email/SMS campaigns, pipelines, and invoicing. Starts with a no-card free trial (up to 25 emails after DKIM setup; paid plans from $299/mo).",
+          "eligibility": "No funding needed",
+          "stages": [
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://keap.com/pricing",
+          "last_verified": "2026-12-18T00:00:00.000Z",
+          "program_url": "https://startupperks.co/programs/keap-free-trial",
+          "claim_url": "https://startupperks.co/go/keap",
+          "deal_guide_url": "https://startupperks.co/deals/keap"
+        },
+        {
+          "id": "aircall-free-trial",
+          "provider": "Aircall",
+          "provider_slug": "aircall",
+          "program_name": "Aircall free trial",
+          "category": "crm",
+          "category_label": "CRM, email & outbound",
+          "budget_tier": "direct",
+          "condition": "Free trial + 100 AI mins",
+          "value_text": "Free trial + 100 AI Voice Agent minutes",
+          "terms_summary": "Cloud business phone system for sales and support teams with a free trial and 100 AI Voice Agent minutes, replacing legacy PBX or RingCentral seats.",
+          "eligibility": "No funding needed",
+          "stages": [
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://aircall.io/pricing/",
+          "last_verified": "2026-10-28T00:00:00.000Z",
+          "program_url": "https://startupperks.co/programs/aircall-free-trial",
+          "claim_url": "https://startupperks.co/go/aircall",
+          "deal_guide_url": "https://startupperks.co/deals/aircall"
+        },
+        {
+          "id": "reddit-ads-credit-offer",
+          "provider": "Reddit Ads",
+          "provider_slug": "reddit-ads",
+          "program_name": "Reddit Ads Credit Offer",
+          "category": "crm",
+          "category_label": "CRM, email & outbound",
+          "budget_tier": "spend_required",
+          "condition": "Needs $1,000 ad spend",
+          "value_text": "$1,000 in ad credit when you spend $1,000",
+          "terms_summary": "$1,000 in promotional Reddit ad credit after you spend $1,000 on qualifying ads (new advertisers, payment method on file; claim before spending).",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://ads.reddit.com/register",
+          "last_verified": "2026-12-25T09:21:35.872Z",
+          "program_url": "https://startupperks.co/programs/reddit-ads-credit-offer",
+          "claim_url": "https://startupperks.co/go/reddit-ads",
+          "deal_guide_url": "https://startupperks.co/deals/reddit-ads"
+        },
+        {
+          "id": "trengo-free-trial",
+          "provider": "Trengo",
+          "provider_slug": "trengo",
+          "program_name": "Trengo demo or 7-day free trial",
+          "category": "crm",
+          "category_label": "CRM, email & outbound",
+          "budget_tier": "direct",
+          "condition": "7-day trial, no card",
+          "value_text": "7-day free trial, no card",
+          "terms_summary": "Shared omnichannel team inbox combining business email, WhatsApp, and live chat into one queue. Starts with a 7-day no-card free trial.",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://trengo.com/prices",
+          "last_verified": "2026-12-07T00:00:00.000Z",
+          "program_url": "https://startupperks.co/programs/trengo-free-trial",
+          "claim_url": "https://startupperks.co/go/trengo",
+          "deal_guide_url": "https://startupperks.co/deals/trengo"
+        },
+        {
+          "id": "beehiiv-beehiiv-for-startups",
+          "provider": "beehiiv",
+          "provider_slug": "beehiiv",
+          "program_name": "beehiiv for Startups",
+          "category": "crm",
+          "category_label": "CRM, email & outbound",
+          "budget_tier": "direct",
+          "condition": "Self-serve (2.5K subs)",
+          "value_text": "Free up to 2,500 subscribers",
+          "terms_summary": "Free forever newsletter, website, and podcast platform for up to 2,500 subscribers at $0/mo, plus a partner discount on the first 3 paid months if you upgrade.",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://www.beehiiv.com/pricing",
+          "last_verified": "2026-10-28T06:00:25.214Z",
+          "program_url": "https://startupperks.co/programs/beehiiv-beehiiv-for-startups",
+          "claim_url": "https://startupperks.co/go/beehiiv",
+          "deal_guide_url": "https://startupperks.co/deals/beehiiv"
+        },
+        {
+          "id": "kit-free-plan",
+          "provider": "Kit (formerly ConvertKit)",
+          "provider_slug": "kit",
+          "program_name": "Kit Free plan",
+          "category": "crm",
+          "category_label": "CRM, email & outbound",
+          "budget_tier": "direct",
+          "condition": "Self-serve",
+          "value_text": "Free up to 10,000 subscribers",
+          "terms_summary": "$0/mo Newsletter plan for up to 10,000 subscribers with unlimited broadcasts, landing pages, and forms (paid Creator starts at $390/yr billed yearly for automations).",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://kit.com/pricing",
+          "last_verified": "2026-10-30T00:00:00.000Z",
+          "program_url": "https://startupperks.co/programs/kit-free-plan",
+          "claim_url": "https://startupperks.co/go/kit",
+          "deal_guide_url": "https://startupperks.co/deals/kit"
+        },
+        {
+          "id": "folk-folk-for-startups",
+          "provider": "folk",
+          "provider_slug": "folk",
+          "program_name": "folk for Startups",
+          "category": "crm",
+          "category_label": "CRM, email & outbound",
+          "budget_tier": "approval",
+          "condition": "Startup discount (30% off)",
+          "value_text": "Up to 30% off (startups, students, NGOs)",
+          "terms_summary": "Lightweight collaborative CRM for founder-led sales, fundraising, and recruiting with up to 30% off for eligible startups.",
+          "eligibility": "Any startup",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://www.folk.app/startup-crm",
+          "last_verified": "2026-12-25T18:22:01.954Z",
+          "program_url": "https://startupperks.co/programs/folk-folk-for-startups",
+          "claim_url": "https://startupperks.co/go/folk",
+          "deal_guide_url": "https://startupperks.co/deals/folk"
+        },
+        {
+          "id": "getresponse-free-plan",
+          "provider": "GetResponse",
+          "provider_slug": "getresponse",
+          "program_name": "GetResponse Free plan",
+          "category": "crm",
+          "category_label": "CRM, email & outbound",
+          "budget_tier": "direct",
+          "condition": "Self-serve (500 contacts)",
+          "value_text": "Free plan (500 contacts)",
+          "terms_summary": "Free forever email marketing and landing page account for up to 500 contacts with no credit card (includes a 14-day preview of automation features).",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://www.getresponse.com/help/can-i-try-getresponse-before-i-buy.html",
+          "last_verified": "2026-12-25T13:20:42.851Z",
+          "program_url": "https://startupperks.co/programs/getresponse-free-plan",
+          "claim_url": "https://startupperks.co/go/getresponse",
+          "deal_guide_url": "https://startupperks.co/deals/getresponse"
+        },
+        {
+          "id": "close-stack20-annual-discount",
+          "provider": "Close",
+          "provider_slug": "close",
+          "program_name": "Close extra 20% off the first year (code STACK20)",
+          "category": "crm",
+          "category_label": "CRM, email & outbound",
+          "budget_tier": "spend_required",
+          "condition": "20% off annual (STACK20)",
+          "value_text": "Extra 20% off the first year (annual plans)",
+          "terms_summary": "Sales CRM with built-in calling, power dialer, email, and SMS. New customers on an annual plan get an extra 20% off year 1 with code STACK20 (valid through Dec 31, 2026).",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://www.close.com/stack-your-savings",
+          "last_verified": "2026-10-25T00:00:00.000Z",
+          "program_url": "https://startupperks.co/programs/close-stack20-annual-discount",
+          "claim_url": "https://startupperks.co/go/close",
+          "deal_guide_url": "https://startupperks.co/deals/close"
+        },
+        {
+          "id": "pipedrive-free-trial",
+          "provider": "Pipedrive",
+          "provider_slug": "pipedrive",
+          "program_name": "Pipedrive 30-day free trial",
+          "category": "crm",
+          "category_label": "CRM, email & outbound",
+          "budget_tier": "direct",
+          "condition": "Self-serve (30-day trial)",
+          "value_text": "30-day free trial (vs. standard 14 days), no card",
+          "terms_summary": "Extended 30-day free trial (vs. standard 14 days) with full CRM access and no credit card required; converts to a paid plan after 30 days.",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://www.pipedrive.com/en/crm-free-trial",
+          "last_verified": "2026-12-16T00:00:00.000Z",
+          "program_url": "https://startupperks.co/programs/pipedrive-free-trial",
+          "claim_url": "https://startupperks.co/go/pipedrive",
+          "deal_guide_url": "https://startupperks.co/deals/pipedrive"
+        },
+        {
+          "id": "activecampaign-free-trial",
+          "provider": "ActiveCampaign",
+          "provider_slug": "activecampaign",
+          "program_name": "ActiveCampaign 14-day free trial",
+          "category": "crm",
+          "category_label": "CRM, email & outbound",
+          "budget_tier": "direct",
+          "condition": "14-day trial, no card",
+          "value_text": "14-day free trial, no card",
+          "terms_summary": "Email marketing and multi-step lifecycle automation with a 14-day free trial and no credit card required.",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://www.activecampaign.com/pricing",
+          "last_verified": "2026-12-25T17:22:04.716Z",
+          "program_url": "https://startupperks.co/programs/activecampaign-free-trial",
+          "claim_url": "https://startupperks.co/go/activecampaign",
+          "deal_guide_url": "https://startupperks.co/deals/activecampaign"
+        },
+        {
+          "id": "clickup-free-plan",
+          "provider": "ClickUp",
+          "provider_slug": "clickup",
+          "program_name": "ClickUp Free Forever plan",
+          "category": "crm",
+          "category_label": "CRM, email & outbound",
+          "budget_tier": "direct",
+          "condition": "Self-serve",
+          "value_text": "Free plan (unlimited members)",
+          "terms_summary": "Free Forever plan for unlimited members, unlimited tasks, and 5 Spaces (60 MB storage cap; paid Core starts at $9/user/mo).",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://clickup.com/pricing",
+          "last_verified": "2026-12-25T17:20:24.616Z",
+          "program_url": "https://startupperks.co/programs/clickup-free-plan",
+          "claim_url": "https://startupperks.co/go/clickup",
+          "deal_guide_url": "https://startupperks.co/deals/clickup"
+        },
+        {
+          "id": "proton-mail-business-free-trial",
+          "provider": "Proton for Business",
+          "provider_slug": "proton-business",
+          "program_name": "Proton Mail for Business 14-day free trial",
+          "category": "crm",
+          "category_label": "CRM, email & outbound",
+          "budget_tier": "direct",
+          "condition": "Self-serve (14-day trial)",
+          "value_text": "14-day free trial + 30-day guarantee",
+          "terms_summary": "Swiss encrypted business email and calendar on your custom domain with a 14-day free trial and 30-day money-back guarantee, then paid per seat.",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://proton.me/business/plans",
+          "last_verified": "2026-12-25T17:20:56.649Z",
+          "program_url": "https://startupperks.co/programs/proton-mail-business-free-trial",
+          "claim_url": "https://startupperks.co/go/proton-business?p=proton-mail-business-free-trial",
+          "deal_guide_url": "https://startupperks.co/deals/proton-business"
+        },
+        {
+          "id": "postmark-bootstrapper-credit",
+          "provider": "Postmark",
+          "provider_slug": "postmark",
+          "program_name": "Postmark Bootstrapper Credit",
+          "category": "crm",
+          "category_label": "CRM, email & outbound",
+          "budget_tier": "approval",
+          "condition": "Eligibility check",
+          "value_text": "$75 account credit",
+          "terms_summary": "One-time $75 transactional email credit with no stated expiry. Requires a launched, revenue-charging product with zero outside investment.",
+          "eligibility": "No funding needed",
+          "stages": [
+            "pre-seed",
+            "seed"
+          ],
+          "funding_eligibility": [
+            "bootstrapped"
+          ],
+          "source_url": "https://postmarkapp.com/for/bootstrapped-startups",
+          "last_verified": "2026-12-25T17:20:56.649Z",
+          "program_url": "https://startupperks.co/programs/postmark-bootstrapper-credit",
+          "claim_url": "https://startupperks.co/go/postmark?p=postmark-bootstrapper-credit",
+          "deal_guide_url": "https://startupperks.co/deals/postmark"
+        },
+        {
+          "id": "ringcentral-free-trial",
+          "provider": "RingCentral",
+          "provider_slug": "ringcentral",
+          "program_name": "RingEX free trial",
+          "category": "crm",
+          "category_label": "CRM, email & outbound",
+          "budget_tier": "direct",
+          "condition": "14-day RingEX trial",
+          "value_text": "14-day trial, up to 5 users",
+          "terms_summary": "14-day RingEX cloud business phone, messaging, and video trial for up to 5 users with instant setup.",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://www.ringcentral.com/pricing/business-phone",
+          "last_verified": "2026-12-25T23:21:40.022Z",
+          "program_url": "https://startupperks.co/programs/ringcentral-free-trial",
+          "claim_url": "https://startupperks.co/go/ringcentral",
+          "deal_guide_url": null
+        },
+        {
+          "id": "fastmail-free-trial",
+          "provider": "Fastmail",
+          "provider_slug": "fastmail",
+          "program_name": "Fastmail Business 30-day free trial",
+          "category": "crm",
+          "category_label": "CRM, email & outbound",
+          "budget_tier": "direct",
+          "condition": "30d trial + 10% off yr 1",
+          "value_text": "30-day free trial",
+          "terms_summary": "Fast custom-domain business email, calendar, and contacts with up to a 30-day free trial and 10% off the first 12 months for new customers.",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://www.fastmail.com/pricing/",
+          "last_verified": "2026-12-26T00:22:01.280Z",
+          "program_url": "https://startupperks.co/programs/fastmail-free-trial",
+          "claim_url": "https://startupperks.co/go/fastmail",
+          "deal_guide_url": "https://startupperks.co/deals/fastmail"
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "label": "AI dev tools & model APIs",
+      "budget_hint": "AI agent platforms, web data APIs, model gateways, monitoring, and GPUs",
+      "offer_count": 15,
+      "offers": [
+        {
+          "id": "botpress-free-plan",
+          "provider": "Botpress",
+          "provider_slug": "botpress",
+          "program_name": "Botpress Free plan",
+          "category": "ai",
+          "category_label": "AI dev tools & model APIs",
+          "budget_tier": "direct",
+          "condition": "Self-serve free tier",
+          "value_text": "Free: 100 conversations, 3 agents",
+          "terms_summary": "AI agent and customer chatbot builder with a $0 Free plan including 100 conversations, 3 AI agents, and 3 seats with no top-ups or overage bills.",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://botpress.com/pricing",
+          "last_verified": "2026-11-03T12:00:48.010Z",
+          "program_url": "https://startupperks.co/programs/botpress-free-plan",
+          "claim_url": "https://startupperks.co/go/botpress",
+          "deal_guide_url": "https://startupperks.co/deals/botpress"
+        },
+        {
+          "id": "parallel-ai-free-credits",
+          "provider": "Parallel AI",
+          "provider_slug": "parallel-ai",
+          "program_name": "Parallel AI free credits",
+          "category": "ai",
+          "category_label": "AI dev tools & model APIs",
+          "budget_tier": "direct",
+          "condition": "Self-serve",
+          "value_text": "50 free credits, no card",
+          "terms_summary": "$0/mo Pay As You Go plan with 50 free one-time autonomous AI agent credits and no credit card required.",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://parallellabs.app/pricing",
+          "last_verified": "2026-10-15T18:00:27.688Z",
+          "program_url": "https://startupperks.co/programs/parallel-ai-free-credits",
+          "claim_url": "https://startupperks.co/go/parallel-ai",
+          "deal_guide_url": "https://startupperks.co/deals/parallel-ai"
+        },
+        {
+          "id": "chipp-free-starter",
+          "provider": "Chipp",
+          "provider_slug": "chipp",
+          "program_name": "Chipp AI Agent Platform (Free Starter & Self-Serve)",
+          "category": "ai",
+          "category_label": "AI dev tools & model APIs",
+          "budget_tier": "direct",
+          "condition": "Self-serve free tier",
+          "value_text": "$0 starter tier + self-serve AI agents",
+          "terms_summary": "Build and deploy commercial AI agents across web, Slack, Teams, email, SMS, and WhatsApp on the $0 starter tier before upgrading to team plans (from $100/mo).",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://chipp.ai/pricing",
+          "last_verified": "2026-12-25T17:21:28.039Z",
+          "program_url": "https://startupperks.co/programs/chipp-free-starter",
+          "claim_url": "https://startupperks.co/go/chipp",
+          "deal_guide_url": "https://startupperks.co/deals/chipp"
+        },
+        {
+          "id": "scraperapi-scraperapi-free-trial",
+          "provider": "ScraperAPI",
+          "provider_slug": "scraperapi",
+          "program_name": "ScraperAPI Free Plan",
+          "category": "ai",
+          "category_label": "AI dev tools & model APIs",
+          "budget_tier": "direct",
+          "condition": "Self-serve (1K/mo free)",
+          "value_text": "1,000 API credits a month",
+          "terms_summary": "Rotating proxy and JS-rendered web scraping API with 1,000 free API credits every month (plus 5,000 credits during the first 7 days after signup).",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://www.scraperapi.com/pricing/",
+          "last_verified": "2026-12-25T09:22:20.612Z",
+          "program_url": "https://startupperks.co/programs/scraperapi-scraperapi-free-trial",
+          "claim_url": "https://startupperks.co/go/scraperapi",
+          "deal_guide_url": "https://startupperks.co/deals/scraperapi"
+        },
+        {
+          "id": "customgpt-free-trial",
+          "provider": "CustomGPT.ai",
+          "provider_slug": "customgpt",
+          "program_name": "CustomGPT.ai Free trial",
+          "category": "ai",
+          "category_label": "AI dev tools & model APIs",
+          "budget_tier": "direct",
+          "condition": "7-day Standard trial",
+          "value_text": "7-day free trial of Standard",
+          "terms_summary": "Source-cited RAG AI agents trained on your docs and site content. New accounts get a 7-day free trial of the Standard plan (card required; charges after trial).",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://customgpt.ai/pricing/",
+          "last_verified": "2026-11-03T12:00:48.010Z",
+          "program_url": "https://startupperks.co/programs/customgpt-free-trial",
+          "claim_url": "https://startupperks.co/go/customgpt",
+          "deal_guide_url": "https://startupperks.co/deals/customgpt"
+        },
+        {
+          "id": "crawlbase-crawlbase-free-requests",
+          "provider": "Crawlbase",
+          "provider_slug": "crawlbase",
+          "program_name": "Crawlbase free credits",
+          "category": "ai",
+          "category_label": "AI dev tools & model APIs",
+          "budget_tier": "direct",
+          "condition": "Self-serve (1K-5K free)",
+          "value_text": "1,000 free credits, up to 5,000",
+          "terms_summary": "Crawling and structured web extraction API billed only on successful requests: 1,000 free credits on signup with no card, expandable to 5,000 after setup steps.",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://crawlbase.com/pricing",
+          "last_verified": "2026-12-26T02:20:29.567Z",
+          "program_url": "https://startupperks.co/programs/crawlbase-crawlbase-free-requests",
+          "claim_url": "https://startupperks.co/go/crawlbase",
+          "deal_guide_url": "https://startupperks.co/deals/crawlbase"
+        },
+        {
+          "id": "searchapi-free-requests",
+          "provider": "SearchApi",
+          "provider_slug": "searchapi",
+          "program_name": "SearchApi free requests",
+          "category": "ai",
+          "category_label": "AI dev tools & model APIs",
+          "budget_tier": "direct",
+          "condition": "Self-serve (100 free)",
+          "value_text": "100 free requests",
+          "terms_summary": "Real-time SERP and structured search JSON API across Google, Bing, YouTube, and Maps: 100 free requests on signup with no credit card.",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://www.searchapi.io/pricing",
+          "last_verified": "2026-12-11T15:01:26.300Z",
+          "program_url": "https://startupperks.co/programs/searchapi-free-requests",
+          "claim_url": "https://startupperks.co/go/searchapi",
+          "deal_guide_url": "https://startupperks.co/deals/searchapi"
+        },
+        {
+          "id": "hyperping-free-plan",
+          "provider": "Hyperping",
+          "provider_slug": "hyperping",
+          "program_name": "Free plan",
+          "category": "ai",
+          "category_label": "AI dev tools & model APIs",
+          "budget_tier": "direct",
+          "condition": "Self-serve free tier",
+          "value_text": "Free plan (20 monitors, 1 status page)",
+          "terms_summary": "Perpetual $0 uptime monitoring and status page tier covering 20 monitors and 1 public status page for engineering teams.",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://hyperping.com/pricing",
+          "last_verified": "2026-10-25T06:01:05.090Z",
+          "program_url": "https://startupperks.co/programs/hyperping-free-plan",
+          "claim_url": "https://startupperks.co/go/hyperping",
+          "deal_guide_url": "https://startupperks.co/deals/hyperping"
+        },
+        {
+          "id": "bugherd-free-trial",
+          "provider": "BugHerd",
+          "provider_slug": "bugherd",
+          "program_name": "BugHerd free trial",
+          "category": "ai",
+          "category_label": "AI dev tools & model APIs",
+          "budget_tier": "direct",
+          "condition": "7-day trial, no card",
+          "value_text": "7-day free trial, no card",
+          "terms_summary": "Visual website feedback and QA bug-tracking board with a 7-day no-card free trial and a 3-month partner discount for new subscriptions.",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://bugherd.com/pricing",
+          "last_verified": "2026-10-29T00:00:00.000Z",
+          "program_url": "https://startupperks.co/programs/bugherd-free-trial",
+          "claim_url": "https://startupperks.co/go/bugherd",
+          "deal_guide_url": "https://startupperks.co/deals/bugherd"
+        },
+        {
+          "id": "base44-free-plan",
+          "provider": "Base44",
+          "provider_slug": "base44",
+          "program_name": "Base44 Free Plan",
+          "category": "ai",
+          "category_label": "AI dev tools & model APIs",
+          "budget_tier": "direct",
+          "condition": "Self-serve free tier",
+          "value_text": "25 free message credits a month",
+          "terms_summary": "AI full-stack app builder with built-in backend, database, and auth: $0 free plan includes 25 monthly message credits and up to 5 apps.",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://base44.com/pricing",
+          "last_verified": "2026-12-25T16:22:33.225Z",
+          "program_url": "https://startupperks.co/programs/base44-free-plan",
+          "claim_url": "https://startupperks.co/go/base44",
+          "deal_guide_url": "https://startupperks.co/deals/base44"
+        },
+        {
+          "id": "byteplus-ai-startups-accelerator",
+          "provider": "BytePlus",
+          "provider_slug": "byteplus",
+          "program_name": "BytePlus AI Startups Accelerator",
+          "category": "ai",
+          "category_label": "AI dev tools & model APIs",
+          "budget_tier": "approval",
+          "condition": "Approval (up to $100K)",
+          "value_text": "Up to $100K cloud coupons, 10B+ LLM tokens",
+          "terms_summary": "Up to $100,000 in BytePlus cloud coupons and 10B+ LLM tokens for eligible AI startups up to Series D (requires profile application).",
+          "eligibility": "Technology startups through Series D",
+          "stages": [
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://www.byteplus.com/en/contact-us/vstart",
+          "last_verified": "2026-12-25T11:21:59.180Z",
+          "program_url": "https://startupperks.co/programs/byteplus-ai-startups-accelerator",
+          "claim_url": "https://startupperks.co/go/byteplus",
+          "deal_guide_url": "https://startupperks.co/deals/byteplus"
+        },
+        {
+          "id": "llm-api-bonus-credits",
+          "provider": "LLM API",
+          "provider_slug": "llm-api",
+          "program_name": "LLM API: $500 in bonus API credits on your first $500+ top-up",
+          "category": "ai",
+          "category_label": "AI dev tools & model APIs",
+          "budget_tier": "spend_required",
+          "condition": "Needs $500 top-up",
+          "value_text": "$500 in bonus API credits on first $500+ top-up",
+          "terms_summary": "One-time $500 bonus in API credits across 325 models from 24 labs when a new customer makes a first prepaid top-up of $500 or more (enter code StartupPerks500 if asked).",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://llmapi.ai/",
+          "last_verified": "2026-12-03T00:00:00.000Z",
+          "program_url": "https://startupperks.co/programs/llm-api-bonus-credits",
+          "claim_url": "https://startupperks.co/go/llm-api",
+          "deal_guide_url": "https://startupperks.co/deals/llm-api"
+        },
+        {
+          "id": "novita-ai-novita-ai-free-signup-credit",
+          "provider": "Novita AI",
+          "provider_slug": "novita-ai",
+          "program_name": "Novita AI Sandbox free tier",
+          "category": "ai",
+          "category_label": "AI dev tools & model APIs",
+          "budget_tier": "direct",
+          "condition": "Self-serve free tier",
+          "value_text": "Free tier (5 concurrent sandboxes)",
+          "terms_summary": "Free signup tier with 5 concurrent AI sandboxes and serverless open-weight model APIs; usage beyond free quotas is pay-as-you-go.",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://novita.ai/sandbox",
+          "last_verified": "2026-11-29T00:00:00.000Z",
+          "program_url": "https://startupperks.co/programs/novita-ai-novita-ai-free-signup-credit",
+          "claim_url": "https://startupperks.co/go/novita-ai?p=novita-ai-novita-ai-free-signup-credit",
+          "deal_guide_url": "https://startupperks.co/deals/novita-ai"
+        },
+        {
+          "id": "firecrawl-firecrawl-free-plan",
+          "provider": "Firecrawl",
+          "provider_slug": "firecrawl",
+          "program_name": "Firecrawl Free Plan",
+          "category": "ai",
+          "category_label": "AI dev tools & model APIs",
+          "budget_tier": "direct",
+          "condition": "Self-serve (1K/mo free)",
+          "value_text": "1,000 free credits a month",
+          "terms_summary": "Turns websites into clean Markdown and structured JSON for LLM apps: 1,000 free credits every month with no card (plus 10% off first purchase).",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://www.firecrawl.dev/pricing",
+          "last_verified": "2026-12-25T23:21:12.223Z",
+          "program_url": "https://startupperks.co/programs/firecrawl-firecrawl-free-plan",
+          "claim_url": "https://startupperks.co/go/firecrawl",
+          "deal_guide_url": "https://startupperks.co/deals/firecrawl"
+        },
+        {
+          "id": "runpod-referral-bonus-credit",
+          "provider": "Runpod",
+          "provider_slug": "runpod",
+          "program_name": "Runpod bonus credit for new accounts",
+          "category": "ai",
+          "category_label": "AI dev tools & model APIs",
+          "budget_tier": "spend_required",
+          "condition": "Needs $10 deposit",
+          "value_text": "$5 bonus credit (up to $500)",
+          "terms_summary": "Guaranteed $5 bonus GPU credit after loading at least $10 on a new Google SSO account (Runpod states 96% receive $10 or less; Europe gets a fixed $5; expires after 90 days).",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://docs.runpod.io/accounts-billing/referrals",
+          "last_verified": "2026-12-26T03:20:34.091Z",
+          "program_url": "https://startupperks.co/programs/runpod-referral-bonus-credit",
+          "claim_url": "https://startupperks.co/go/runpod",
+          "deal_guide_url": "https://startupperks.co/deals/runpod"
+        }
+      ]
+    },
+    {
+      "id": "ops",
+      "label": "Banking, payroll & e-sign ops",
+      "budget_hint": "Business banking, spend cards, US/global payroll, and e-sign workflows",
+      "offer_count": 18,
+      "offers": [
+        {
+          "id": "remote-employer-account",
+          "provider": "Remote",
+          "provider_slug": "remote",
+          "program_name": "Remote Free Employer Account",
+          "category": "ops",
+          "category_label": "Banking, payroll & e-sign ops",
+          "budget_tier": "direct",
+          "condition": "Self-serve",
+          "value_text": "Free employer account",
+          "terms_summary": "$0 setup and $0 base employer platform fee across 190+ countries; pay per active hire only when you run payroll ($29/mo contractor, $599/mo EOR).",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels"
+          ],
+          "source_url": "https://remote.com/pricing",
+          "last_verified": "2026-12-26T01:21:30.223Z",
+          "program_url": "https://startupperks.co/programs/remote-employer-account",
+          "claim_url": "https://startupperks.co/go/remote",
+          "deal_guide_url": "https://startupperks.co/deals/remote"
+        },
+        {
+          "id": "remote-for-startups",
+          "provider": "Remote",
+          "provider_slug": "remote",
+          "program_name": "Remote for Startups",
+          "category": "ops",
+          "category_label": "Banking, payroll & e-sign ops",
+          "budget_tier": "approval",
+          "condition": "VC / accel. approval",
+          "value_text": "Up to 15% off",
+          "terms_summary": "15% off Remote EOR, contractor management, and global payroll fees for 12 months. Requires VC, accelerator, or incubator backing up to Series A.",
+          "eligibility": "VC / accelerator-backed",
+          "stages": [
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://support.remote.com/hc/en-us/articles/4407291107725-How-much-of-a-discount-does-Remote-s-startup-program-offer",
+          "last_verified": "2026-12-25T17:21:36.012Z",
+          "program_url": "https://startupperks.co/programs/remote-for-startups",
+          "claim_url": "https://startupperks.co/go/remote?p=remote-for-startups",
+          "deal_guide_url": "https://startupperks.co/deals/remote"
+        },
+        {
+          "id": "mercury-startup-banking-perks-marketplace",
+          "provider": "Mercury",
+          "provider_slug": "mercury",
+          "program_name": "Mercury (startup banking + Perks marketplace)",
+          "category": "ops",
+          "category_label": "Banking, payroll & e-sign ops",
+          "budget_tier": "direct",
+          "condition": "Self-serve (US entity)",
+          "value_text": "Free business banking + partner perks marketplace",
+          "terms_summary": "$0/mo base business banking with no minimum balance for US-registered entities with an EIN (optional Plus is $35/mo). Perks marketplace offers carry separate third-party terms.",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://mercury.com/perks",
+          "last_verified": "2026-12-25T15:20:31.564Z",
+          "program_url": "https://startupperks.co/programs/mercury-startup-banking-perks-marketplace",
+          "claim_url": "https://startupperks.co/go/mercury",
+          "deal_guide_url": "https://startupperks.co/deals/mercury"
+        },
+        {
+          "id": "deel-startup-program-free-hr-perks-new-customer-credit",
+          "provider": "Deel",
+          "provider_slug": "deel",
+          "program_name": "Deel Startup Program (free U.S. payroll for founders)",
+          "category": "ops",
+          "category_label": "Banking, payroll & e-sign ops",
+          "budget_tier": "approval",
+          "condition": "VC ($500K+ raised)",
+          "value_text": "Free U.S. payroll for founders for life",
+          "terms_summary": "Free U.S. payroll for founders for life plus first 5 seats free for VC-backed startups with at least $500K raised (verifiable on Crunchbase).",
+          "eligibility": "VC / accelerator-backed",
+          "stages": [
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://www.deel.com/startups/",
+          "last_verified": "2026-12-25T19:21:36.916Z",
+          "program_url": "https://startupperks.co/programs/deel-startup-program-free-hr-perks-new-customer-credit",
+          "claim_url": "https://startupperks.co/go/deel",
+          "deal_guide_url": "https://startupperks.co/deals/deel"
+        },
+        {
+          "id": "pebl-global-eor",
+          "provider": "Pebl",
+          "provider_slug": "pebl",
+          "program_name": "Pebl employer of record (formerly Velocity Global)",
+          "category": "ops",
+          "category_label": "Banking, payroll & e-sign ops",
+          "budget_tier": "direct",
+          "condition": "Global EOR (185+ countries)",
+          "value_text": "EOR from $399/employee/mo",
+          "terms_summary": "Hire international full-time employees in 185+ countries from $399/employee/mo without setting up local entities (pay per active hire).",
+          "eligibility": "No funding needed",
+          "stages": [
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://hellopebl.com/",
+          "last_verified": "2026-12-13T00:00:00.000Z",
+          "program_url": "https://startupperks.co/programs/pebl-global-eor",
+          "claim_url": "https://startupperks.co/go/pebl",
+          "deal_guide_url": "https://startupperks.co/deals/pebl"
+        },
+        {
+          "id": "rippling-for-startups-months-free-promo",
+          "provider": "Rippling",
+          "provider_slug": "rippling",
+          "program_name": "Rippling Startup Stack (6 months free for startups)",
+          "category": "ops",
+          "category_label": "Banking, payroll & e-sign ops",
+          "budget_tier": "spend_required",
+          "condition": "VC + 18-mo contract",
+          "value_text": "Up to 6 months free",
+          "terms_summary": "Up to 6 months free of subscription charges (3 months EOR) for new VC-backed customers after a demo and signed Order Form on an 18-month (1 to 50 staff) or 24-month (51+) contract.",
+          "eligibility": "VC / accelerator-backed",
+          "stages": [
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://www.rippling.com/lp/startupstack",
+          "last_verified": "2026-12-25T02:21:13.583Z",
+          "program_url": "https://startupperks.co/programs/rippling-for-startups-months-free-promo",
+          "claim_url": "https://startupperks.co/go/rippling",
+          "deal_guide_url": "https://startupperks.co/deals/rippling"
+        },
+        {
+          "id": "navan-business-free",
+          "provider": "Navan",
+          "provider_slug": "navan",
+          "program_name": "Navan Business (free travel, expense free for 5 users)",
+          "category": "ops",
+          "category_label": "Banking, payroll & e-sign ops",
+          "budget_tier": "direct",
+          "condition": "Self-serve",
+          "value_text": "Free for up to 300 employees",
+          "terms_summary": "$0 platform fee for corporate travel booking (up to 300 employees) plus free expense management for the first 5 monthly expensing users ($15/user/mo after 5).",
+          "eligibility": "No funding needed",
+          "stages": [
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://navan.com/pricing",
+          "last_verified": "2026-12-23T00:01:09.801Z",
+          "program_url": "https://startupperks.co/programs/navan-business-free",
+          "claim_url": "https://startupperks.co/go/navan",
+          "deal_guide_url": "https://startupperks.co/deals/navan"
+        },
+        {
+          "id": "onpay-free-trial",
+          "provider": "OnPay",
+          "provider_slug": "onpay",
+          "program_name": "OnPay First Month Free",
+          "category": "ops",
+          "category_label": "Banking, payroll & e-sign ops",
+          "budget_tier": "direct",
+          "condition": "Self-serve (1st mo free)",
+          "value_text": "First month free",
+          "terms_summary": "First month free for US payroll and tax filings, then paid plans from $55/mo.",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://onpay.com/get-started/",
+          "last_verified": "2026-12-25T02:20:33.119Z",
+          "program_url": "https://startupperks.co/programs/onpay-free-trial",
+          "claim_url": "https://startupperks.co/go/onpay",
+          "deal_guide_url": "https://startupperks.co/deals/onpay"
+        },
+        {
+          "id": "rise-startup-discount",
+          "provider": "Rise",
+          "provider_slug": "rise",
+          "program_name": "Rise startup discount (contractors, EOR and US payroll)",
+          "category": "ops",
+          "category_label": "Banking, payroll & e-sign ops",
+          "budget_tier": "approval",
+          "condition": "Startup discount",
+          "value_text": "Startup discount",
+          "terms_summary": "Startup discount on global contractor payouts, EOR, and US payroll with fiat or stablecoin funding rails (exact discount confirmed on demo).",
+          "eligibility": "Any startup",
+          "stages": [
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://www.riseworks.io/pricing",
+          "last_verified": "2026-12-25T18:22:41.660Z",
+          "program_url": "https://startupperks.co/programs/rise-startup-discount",
+          "claim_url": "https://startupperks.co/go/rise",
+          "deal_guide_url": "https://startupperks.co/deals/rise"
+        },
+        {
+          "id": "helprange-free-plan-data-room",
+          "provider": "HelpRange",
+          "provider_slug": "helprange",
+          "program_name": "HelpRange Free Plan & Data Rooms",
+          "category": "ops",
+          "category_label": "Banking, payroll & e-sign ops",
+          "budget_tier": "direct",
+          "condition": "Free + 10% off (startupperks)",
+          "value_text": "Free plan + 7-day trial & 10% off yearly / Deal Room Pass",
+          "terms_summary": "Frankfurt EU-hosted fundraising data rooms and document analytics: $0 Free plan + 7-day no-card all-features trial, plus 10% off yearly plans or Deal Room Pass with code startupperks.",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://www.helprange.com/pricing",
+          "last_verified": "2026-12-26T03:21:32.268Z",
+          "program_url": "https://startupperks.co/programs/helprange-free-plan-data-room",
+          "claim_url": "https://startupperks.co/go/helprange",
+          "deal_guide_url": "https://startupperks.co/deals/helprange"
+        },
+        {
+          "id": "upwork-business-plus-2-months-free",
+          "provider": "Upwork",
+          "provider_slug": "upwork",
+          "program_name": "Upwork Business Plus: 2 months free",
+          "category": "ops",
+          "category_label": "Banking, payroll & e-sign ops",
+          "budget_tier": "direct",
+          "condition": "2 months free",
+          "value_text": "2 months free",
+          "terms_summary": "2 months free on Upwork Business Plus to hire vetted engineering, design, and finance specialists for Q1 2027 sprints.",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://www.upwork.com/business-plus",
+          "last_verified": "2026-12-23T00:00:00.000Z",
+          "program_url": "https://startupperks.co/programs/upwork-business-plus-2-months-free",
+          "claim_url": "https://startupperks.co/go/upwork",
+          "deal_guide_url": null
+        },
+        {
+          "id": "airwallex-free-plan",
+          "provider": "Airwallex",
+          "provider_slug": "airwallex",
+          "program_name": "Airwallex Explore plan",
+          "category": "ops",
+          "category_label": "Banking, payroll & e-sign ops",
+          "budget_tier": "direct",
+          "condition": "Self-serve",
+          "value_text": "Free plan (up to 5 Spend users)",
+          "terms_summary": "Explore plan for multi-currency accounts and corporate cards: $0/mo with a $10k minimum balance or $29/mo after a 1-month trial, with up to 5 free Spend users ($12/user/mo beyond 5).",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://www.airwallex.com/pricing",
+          "last_verified": "2026-12-22T00:00:00.000Z",
+          "program_url": "https://startupperks.co/programs/airwallex-free-plan",
+          "claim_url": "https://startupperks.co/go/airwallex",
+          "deal_guide_url": "https://startupperks.co/deals/airwallex"
+        },
+        {
+          "id": "papermark-data-rooms-free-trial",
+          "provider": "Papermark",
+          "provider_slug": "papermark",
+          "program_name": "Papermark Data Rooms 7-day free trial",
+          "category": "ops",
+          "category_label": "Banking, payroll & e-sign ops",
+          "budget_tier": "direct",
+          "condition": "Self-serve (20% off 3 mo)",
+          "value_text": "7-day Data Rooms trial",
+          "terms_summary": "Open-source pitch deck sharing and tracked fundraising data rooms replacing DocSend (EUR 0 free tier, 7-day no-card Data Rooms trial, and auto-applied 20% off paid plans for 3 months).",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://www.papermark.com/pricing",
+          "last_verified": "2026-10-28T00:00:00.000Z",
+          "program_url": "https://startupperks.co/programs/papermark-data-rooms-free-trial",
+          "claim_url": "https://startupperks.co/go/papermark",
+          "deal_guide_url": "https://startupperks.co/deals/papermark"
+        },
+        {
+          "id": "dochub-free-plan",
+          "provider": "DocHub",
+          "provider_slug": "dochub",
+          "program_name": "DocHub free plan and 30-day Pro trial",
+          "category": "ops",
+          "category_label": "Banking, payroll & e-sign ops",
+          "budget_tier": "direct",
+          "condition": "Self-serve",
+          "value_text": "Free plan + 30-day Pro trial",
+          "terms_summary": "Always-free PDF and e-sign plan (3 core uses/mo) plus a 30-day Pro trial that automatically returns to Free if cancelled.",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://dochub.com/pricing",
+          "last_verified": "2026-12-12T00:00:00.000Z",
+          "program_url": "https://startupperks.co/programs/dochub-free-plan",
+          "claim_url": "https://startupperks.co/go/dochub",
+          "deal_guide_url": "https://startupperks.co/deals/dochub"
+        },
+        {
+          "id": "wolven-for-startups",
+          "provider": "Wolven",
+          "provider_slug": "wolven",
+          "program_name": "Wolven for Startups",
+          "category": "ops",
+          "category_label": "Banking, payroll & e-sign ops",
+          "budget_tier": "approval",
+          "condition": "3 months free (STARTUPPERKS)",
+          "value_text": "Up to $2,226 (3 months free)",
+          "terms_summary": "Up to $2,226 value (3 months free) for qualifying startups publishing roles on Wolven; cite code STARTUPPERKS when requesting startup access.",
+          "eligibility": "Any startup",
+          "stages": [
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://wolven.ai/startups",
+          "last_verified": "2026-12-25T00:00:00.000Z",
+          "program_url": "https://startupperks.co/programs/wolven-for-startups",
+          "claim_url": "https://startupperks.co/go/wolven",
+          "deal_guide_url": null
+        },
+        {
+          "id": "signnow-free-trial",
+          "provider": "SignNow",
+          "provider_slug": "signnow",
+          "program_name": "SignNow free trial and API invites",
+          "category": "ops",
+          "category_label": "Banking, payroll & e-sign ops",
+          "budget_tier": "direct",
+          "condition": "Self-serve (7-day trial)",
+          "value_text": "7-day free trial, 250 API invites",
+          "terms_summary": "7-day free e-signature trial with no credit card required plus 250 free API signature invites for developers, then paid plans.",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://www.signnow.com/",
+          "last_verified": "2026-10-28T00:00:00.000Z",
+          "program_url": "https://startupperks.co/programs/signnow-free-trial",
+          "claim_url": "https://startupperks.co/go/signnow",
+          "deal_guide_url": "https://startupperks.co/deals/airslate-signnow"
+        },
+        {
+          "id": "pdffiller-free-trial",
+          "provider": "pdfFiller",
+          "provider_slug": "pdffiller",
+          "program_name": "pdfFiller free 30-day trial",
+          "category": "ops",
+          "category_label": "Banking, payroll & e-sign ops",
+          "budget_tier": "direct",
+          "condition": "Self-serve (30-day trial)",
+          "value_text": "Free 30-day trial, 180-day refunds",
+          "terms_summary": "30-day free trial for fillable PDFs, IRS/HR forms, and e-signatures (bundles airSlate SignNow; paid plans start from $8/mo billed annually).",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://www.pdffiller.com/en/services.htm",
+          "last_verified": "2026-12-25T14:22:51.198Z",
+          "program_url": "https://startupperks.co/programs/pdffiller-free-trial",
+          "claim_url": "https://startupperks.co/go/pdffiller",
+          "deal_guide_url": "https://startupperks.co/deals/pdffiller"
+        },
+        {
+          "id": "foxit-esign-free-trial",
+          "provider": "Foxit",
+          "provider_slug": "foxit",
+          "program_name": "Foxit eSign 14-Day Free Trial",
+          "category": "ops",
+          "category_label": "Banking, payroll & e-sign ops",
+          "budget_tier": "direct",
+          "condition": "Self-serve (14-day trial)",
+          "value_text": "14-day free trial",
+          "terms_summary": "14-day free trial of Foxit eSign for legally binding agreements and PDF workflows, replacing higher-cost DocuSign or Adobe Acrobat Pro seats.",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://www.foxit.com/esign-pdf/pricing.html",
+          "last_verified": "2026-12-12T09:01:20.112Z",
+          "program_url": "https://startupperks.co/programs/foxit-esign-free-trial",
+          "claim_url": "https://startupperks.co/go/foxit",
+          "deal_guide_url": "https://startupperks.co/deals/foxit"
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "label": "Security, identity & compliance",
+      "budget_hint": "Password managers, encrypted suite, auth, and SOC 2 compliance",
+      "offer_count": 6,
+      "offers": [
+        {
+          "id": "mycroft-security-compliance-platform",
+          "provider": "Mycroft",
+          "provider_slug": "mycroft",
+          "program_name": "Mycroft Security & Compliance Platform (SOC 2, ISO 27001, HIPAA)",
+          "category": "security",
+          "category_label": "Security, identity & compliance",
+          "budget_tier": "direct",
+          "condition": "SOC 2 & security stack",
+          "value_text": "All-in-one SOC 2 & security stack",
+          "terms_summary": "All-in-one startup security and SOC 2 compliance platform replacing separate compliance, endpoint, and monitoring contracts.",
+          "eligibility": "No funding needed",
+          "stages": [
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://www.mycroft.io/pricing",
+          "last_verified": "2026-12-14T15:01:37.869Z",
+          "program_url": "https://startupperks.co/programs/mycroft-security-compliance-platform",
+          "claim_url": "https://startupperks.co/go/mycroft",
+          "deal_guide_url": "https://startupperks.co/deals/mycroft"
+        },
+        {
+          "id": "nordpass-business-free-trial",
+          "provider": "NordPass Business",
+          "provider_slug": "nordpass",
+          "program_name": "NordPass Business 14-day free trial",
+          "category": "security",
+          "category_label": "Security, identity & compliance",
+          "budget_tier": "direct",
+          "condition": "Self-serve (14-day trial)",
+          "value_text": "14-day free trial, all features",
+          "terms_summary": "14-day free NordPass Business trial with full team password sharing, activity logs, and breach monitoring, no credit card required.",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://nordpass.com/business-free-trial/",
+          "last_verified": "2026-11-28T12:01:30.488Z",
+          "program_url": "https://startupperks.co/programs/nordpass-business-free-trial",
+          "claim_url": "https://startupperks.co/go/nordpass",
+          "deal_guide_url": "https://startupperks.co/deals/nordpass"
+        },
+        {
+          "id": "kinde-free-plan",
+          "provider": "Kinde",
+          "provider_slug": "kinde",
+          "program_name": "Kinde Free Plan",
+          "category": "security",
+          "category_label": "Security, identity & compliance",
+          "budget_tier": "direct",
+          "condition": "Self-serve (10.5K MAU)",
+          "value_text": "Free up to 10,500 MAU",
+          "terms_summary": "Free B2B authentication, SSO, and organizations plan for up to 10,500 monthly active users (paid Pro plan starts at $25/mo).",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://kinde.com/pricing/",
+          "last_verified": "2026-12-25T02:23:07.656Z",
+          "program_url": "https://startupperks.co/programs/kinde-free-plan",
+          "claim_url": "https://startupperks.co/go/kinde",
+          "deal_guide_url": "https://startupperks.co/deals/kinde"
+        },
+        {
+          "id": "proton-free-trial",
+          "provider": "Proton for Business",
+          "provider_slug": "proton-business",
+          "program_name": "Proton Workspace 14-day free trial (up to 20% off annual)",
+          "category": "security",
+          "category_label": "Security, identity & compliance",
+          "budget_tier": "direct",
+          "condition": "Self-serve (14-day trial)",
+          "value_text": "14-day free trial + up to 20% off",
+          "terms_summary": "Swiss end-to-end encrypted business suite (Mail, VPN, Drive, Pass) with a 14-day free Business trial and up to 20% off annual plans.",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://proton.me/business/plans",
+          "last_verified": "2026-12-25T17:20:56.649Z",
+          "program_url": "https://startupperks.co/programs/proton-free-trial",
+          "claim_url": "https://startupperks.co/go/proton-business",
+          "deal_guide_url": "https://startupperks.co/deals/proton-business"
+        },
+        {
+          "id": "1password-free-trial",
+          "provider": "1Password",
+          "provider_slug": "1password",
+          "program_name": "1Password Business free trial",
+          "category": "security",
+          "category_label": "Security, identity & compliance",
+          "budget_tier": "direct",
+          "condition": "Self-serve (14-day trial)",
+          "value_text": "14-day free trial (Business)",
+          "terms_summary": "14-day free trial of 1Password Business for team passwords, passkeys, and SSH/API secrets management, replacing LastPass or Dashlane.",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://1password.com/pricing/business",
+          "last_verified": "2026-12-12T00:00:00.000Z",
+          "program_url": "https://startupperks.co/programs/1password-free-trial",
+          "claim_url": "https://startupperks.co/go/1password",
+          "deal_guide_url": "https://startupperks.co/deals/1password"
+        },
+        {
+          "id": "tresorit-free-trial",
+          "provider": "Tresorit",
+          "provider_slug": "tresorit",
+          "program_name": "Tresorit 14-day free trial",
+          "category": "security",
+          "category_label": "Security, identity & compliance",
+          "budget_tier": "direct",
+          "condition": "Self-serve (14-day trial)",
+          "value_text": "14-day free trial",
+          "terms_summary": "14-day free trial of Swiss end-to-end encrypted cloud storage and secure file sharing for legal contracts, cap tables, and board docs.",
+          "eligibility": "No funding needed",
+          "stages": [
+            "idea",
+            "pre-seed",
+            "seed",
+            "series-a"
+          ],
+          "funding_eligibility": [
+            "bootstrapped",
+            "angels",
+            "vc-or-accelerator-backed"
+          ],
+          "source_url": "https://tresorit.com/pricing/business",
+          "last_verified": "2026-11-26T00:00:00.000Z",
+          "program_url": "https://startupperks.co/programs/tresorit-free-trial",
+          "claim_url": "https://startupperks.co/go/tresorit",
+          "deal_guide_url": "https://startupperks.co/deals/tresorit"
+        }
+      ]
+    }
+  ],
+  "renewal_tracks": [
+    {
+      "id": "accounting-incorp",
+      "label": "Accounting, Tax & Incorporation",
+      "category": "accounting",
+      "replacing_incumbents": "Bench, Pilot, Stripe Atlas, legacy CPA, manual state filings",
+      "switch_note": "Consolidate 2027 US incorporation, registered agent, bookkeeping, sales-tax compliance, and R&D tax credit recovery with verified startup offers.",
+      "calculator_url": "https://startupperks.co/stack-calculator?mode=renewal",
+      "recommended_offers": [
+        "fondo-startup-bookkeeping-tax-credits",
+        "numeral-startupperks-20-off",
+        "dext-free-trial",
+        "firstbase-free-credits",
+        "doola-us-company-formation",
+        "quickbooks-online-50-off-3-months",
+        "tailor-brands-0-llc-formation",
+        "harbor-compliance-harbor-compliance-filings",
+        "legalzoom-legalzoom-basic-llc-0",
+        "clemta-startupperks-discount"
+      ]
+    },
+    {
+      "id": "cloud-aws",
+      "label": "Cloud Infrastructure & Hosting",
+      "category": "cloud",
+      "replacing_incumbents": "Full-price AWS, GCP, Azure, Heroku, DigitalOcean",
+      "switch_note": "Offset existing AWS bills with verified startup credit applications or shift staging and production workloads to self-serve cloud credits and free tiers.",
+      "calculator_url": "https://startupperks.co/stack-calculator?mode=renewal",
+      "recommended_offers": [
+        "clowdey-aws-credits",
+        "vultr-digital-startup-program",
+        "vultr-new-customer-credit",
+        "upcloud-free-trial-credits",
+        "servebolt-servebolt-startup-program",
+        "seenode-free-static-sites-and-trial",
+        "cloudways-free-trial",
+        "netlify-free-plan",
+        "railway-free-plan"
+      ]
+    },
+    {
+      "id": "crm-email",
+      "label": "CRM, Business Email & Outbound",
+      "category": "crm",
+      "replacing_incumbents": "HubSpot, Salesforce, Mailchimp, RingCentral, legacy team inbox",
+      "switch_note": "Replace high-seat CRM, outbound, cloud phone, newsletter, and custom-domain business email renewals with startup discounts, extended trials, and free tiers.",
+      "calculator_url": "https://startupperks.co/stack-calculator?mode=renewal",
+      "recommended_offers": [
+        "amplemarket-free-trial",
+        "keap-free-trial",
+        "aircall-free-trial",
+        "reddit-ads-credit-offer",
+        "trengo-free-trial",
+        "beehiiv-beehiiv-for-startups",
+        "kit-free-plan",
+        "folk-folk-for-startups",
+        "getresponse-free-plan",
+        "close-stack20-annual-discount",
+        "pipedrive-free-trial",
+        "activecampaign-free-trial",
+        "clickup-free-plan",
+        "proton-mail-business-free-trial",
+        "postmark-bootstrapper-credit",
+        "fastmail-free-trial"
+      ]
+    },
+    {
+      "id": "ai-llm",
+      "label": "AI Dev Tools, Agents & Model APIs",
+      "category": "ai",
+      "replacing_incumbents": "Direct OpenAI/Anthropic bills, separate scraping, agent & uptime APIs",
+      "switch_note": "Cut AI engineering spend with free agent builders, web-data APIs, uptime monitoring, sandbox tiers, and matched LLM API top-up credits.",
+      "calculator_url": "https://startupperks.co/stack-calculator?mode=renewal",
+      "recommended_offers": [
+        "botpress-free-plan",
+        "parallel-ai-free-credits",
+        "chipp-free-starter",
+        "scraperapi-scraperapi-free-trial",
+        "customgpt-free-trial",
+        "crawlbase-crawlbase-free-requests",
+        "searchapi-free-requests",
+        "hyperping-free-plan",
+        "bugherd-free-trial",
+        "base44-free-plan",
+        "llm-api-bonus-credits",
+        "novita-ai-novita-ai-free-signup-credit",
+        "firecrawl-firecrawl-free-plan",
+        "runpod-referral-bonus-credit"
+      ]
+    },
+    {
+      "id": "hr-payroll",
+      "label": "US Payroll & HRIS",
+      "category": "ops",
+      "replacing_incumbents": "Gusto, ADP, Paychex, Justworks",
+      "switch_note": "Compare first-month-free payroll or VC-backed months-free offers before signing a 2027 annual HRIS renewal.",
+      "calculator_url": "https://startupperks.co/stack-calculator?mode=renewal",
+      "recommended_offers": [
+        "rippling-for-startups-months-free-promo",
+        "deel-startup-program-free-hr-perks-new-customer-credit",
+        "onpay-free-trial"
+      ]
+    },
+    {
+      "id": "expense-travel",
+      "label": "Corporate Cards, Travel & Expense",
+      "category": "ops",
+      "replacing_incumbents": "Expensify, SAP Concur, Brex, Ramp, legacy banks",
+      "switch_note": "Cut per-seat expense software fees with $0 travel/expense tiers (up to 5 expensing users) and $0 base banking.",
+      "calculator_url": "https://startupperks.co/stack-calculator?mode=renewal",
+      "recommended_offers": [
+        "mercury-startup-banking-perks-marketplace",
+        "navan-business-free",
+        "airwallex-free-plan"
+      ]
+    },
+    {
+      "id": "global-eor",
+      "label": "Global EOR & International Contractors",
+      "category": "ops",
+      "replacing_incumbents": "Oyster HR, Papaya Global, legacy EOR",
+      "switch_note": "Switch to $0 base platform accounts or startup EOR discounts before adding Q1 international hires.",
+      "calculator_url": "https://startupperks.co/stack-calculator?mode=renewal",
+      "recommended_offers": [
+        "remote-for-startups",
+        "remote-employer-account",
+        "pebl-global-eor",
+        "deel-startup-program-free-hr-perks-new-customer-credit",
+        "rise-startup-discount"
+      ]
+    },
+    {
+      "id": "esign-pdf",
+      "label": "E-Signature, PDF & Data Rooms",
+      "category": "ops",
+      "replacing_incumbents": "DocuSign, Adobe Acrobat Pro, DocSend, PandaDoc",
+      "switch_note": "Replace enterprise per-seat e-signature, PDF editing (W-9/1099 forms), and DocSend renewals with startup-priced suites, free tiers, and Papermark's 20% partner discount.",
+      "calculator_url": "https://startupperks.co/stack-calculator?mode=renewal",
+      "recommended_offers": [
+        "signnow-free-trial",
+        "pdffiller-free-trial",
+        "dochub-free-plan",
+        "foxit-esign-free-trial",
+        "papermark-data-rooms-free-trial"
+      ]
+    },
+    {
+      "id": "security-passwords",
+      "label": "Security, Passwords & Encrypted Suite",
+      "category": "security",
+      "replacing_incumbents": "LastPass, Dashlane, Dropbox, legacy VPN",
+      "switch_note": "Consolidate encrypted business mail, VPN, Drive, and team password vaults with 14-day Business trials and annual discounts.",
+      "calculator_url": "https://startupperks.co/stack-calculator?mode=renewal",
+      "recommended_offers": [
+        "proton-free-trial",
+        "1password-free-trial",
+        "nordpass-business-free-trial",
+        "tresorit-free-trial"
+      ]
+    },
+    {
+      "id": "compliance-auth",
+      "label": "SOC 2 Compliance & B2B Auth",
+      "category": "security",
+      "replacing_incumbents": "Vanta, Drata, Auth0 / Okta",
+      "switch_note": "Replace separate compliance + auth renewals with an all-in-one startup security stack and free auth up to 10,500 MAU.",
+      "calculator_url": "https://startupperks.co/stack-calculator?mode=renewal",
+      "recommended_offers": [
+        "mycroft-security-compliance-platform",
+        "kinde-free-plan"
+      ]
+    }
+  ],
+  "vendor_upgrades": {
+    "summary": "Self-serve Q1 2027 sponsored placement and walkthrough upgrades for SaaS startup-program managers.",
+    "sponsor_page_url": "https://startupperks.co/sponsor",
+    "free_listing_url": "https://startupperks.co/list-your-program",
+    "packages": [
+      {
+        "id": "q1-home",
+        "name": "30-Day Homepage Deal Slot",
+        "price_usd": 100,
+        "billing": "one_time",
+        "cadence": "30 days live",
+        "stripe_checkout_url": "https://startupperks.co/sponsor?tier=q1-home&mode=card#sponsor-checkout-form",
+        "invoice_booking_url": "https://startupperks.co/sponsor?tier=q1-home&mode=invoice#sponsor-checkout-form"
+      },
+      {
+        "id": "q1-slot",
+        "name": "30-Day Category Slot",
+        "price_usd": 250,
+        "billing": "one_time",
+        "cadence": "30 days live",
+        "stripe_checkout_url": "https://startupperks.co/sponsor?tier=q1-slot&mode=card#sponsor-checkout-form",
+        "invoice_booking_url": "https://startupperks.co/sponsor?tier=q1-slot&mode=invoice#sponsor-checkout-form"
+      },
+      {
+        "id": "q1-slot-monthly",
+        "name": "Monthly Category Sponsor",
+        "price_usd": 225,
+        "billing": "monthly",
+        "cadence": "per month, cancel anytime",
+        "stripe_checkout_url": "https://startupperks.co/sponsor?tier=q1-slot-monthly&mode=card#sponsor-checkout-form",
+        "invoice_booking_url": "https://startupperks.co/sponsor?tier=q1-slot-monthly&mode=invoice#sponsor-checkout-form"
+      },
+      {
+        "id": "q1-stack-monthly",
+        "name": "Monthly Founder Stack Partner",
+        "price_usd": 450,
+        "billing": "monthly",
+        "cadence": "per month, cancel anytime",
+        "stripe_checkout_url": "https://startupperks.co/sponsor?tier=q1-stack-monthly&mode=card#sponsor-checkout-form",
+        "invoice_booking_url": "https://startupperks.co/sponsor?tier=q1-stack-monthly&mode=invoice#sponsor-checkout-form"
+      },
+      {
+        "id": "q1-walkthrough",
+        "name": "Featured Walkthrough Guide",
+        "price_usd": 500,
+        "billing": "one_time",
+        "cadence": "12+ months live",
+        "stripe_checkout_url": "https://startupperks.co/sponsor?tier=q1-walkthrough&mode=card#sponsor-checkout-form",
+        "invoice_booking_url": "https://startupperks.co/sponsor?tier=q1-walkthrough&mode=invoice#sponsor-checkout-form"
+      },
+      {
+        "id": "q1-guide",
+        "name": "Featured Walkthrough Guide + 30-Day Category Box",
+        "price_usd": 750,
+        "billing": "one_time",
+        "cadence": "12+ mo guide + 30d box",
+        "stripe_checkout_url": "https://startupperks.co/sponsor?tier=q1-guide&mode=card#sponsor-checkout-form",
+        "invoice_booking_url": "https://startupperks.co/sponsor?tier=q1-guide&mode=invoice#sponsor-checkout-form"
+      }
+    ]
+  },
+  "discovery": {
+    "llms_txt": "https://startupperks.co/llms.txt",
+    "llms_full_txt": "https://startupperks.co/llms-full.txt",
+    "json_feed": "https://startupperks.co/feed.json",
+    "atom_feed": "https://startupperks.co/feed.xml",
+    "full_dataset_json": "https://startupperks.co/api/dataset",
+    "full_dataset_csv": "https://startupperks.co/api/dataset?format=csv",
+    "openapi_json": "https://startupperks.co/openapi.json",
+    "mcp_server": "https://startupperks.co/mcp"
+  }
+}
