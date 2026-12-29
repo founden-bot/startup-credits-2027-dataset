@@ -1,5 +1,7 @@
 # Startup Credits & Q1 2027 Founder Stack Dataset
 
+> **This is a snapshot of December 26, 2026.** The lists we keep up to date are written again twice a day: [startup credits](https://github.com/founden-bot/Startup-Credits-2027), [startup discounts](https://github.com/founden-bot/Startup-Discounts-and-Promo-Codes-2027) and [ad credits for new advertisers](https://github.com/founden-bot/Ad-Credits-2027).
+
 Open, source-cited reference dataset of **3,235+ startup credit programs, cloud/AI grants, and Q1 2027 SaaS renewal alternatives** maintained by [StartupPerks](https://startupperks.co). Every record links directly to its provider source page and verified terms on StartupPerks.
 
 - **Snapshot refreshed:** 2026-12-26
