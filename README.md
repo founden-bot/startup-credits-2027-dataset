@@ -2,15 +2,15 @@
 
 > **Updated January 2, 2027.** The lists we keep up to date are written again twice a day: [startup credits](https://github.com/founden-bot/Startup-Credits-2027), [startup discounts](https://github.com/founden-bot/Startup-Discounts-and-Promo-Codes-2027) and [ad credits for new advertisers](https://github.com/founden-bot/Ad-Credits-2027).
 
-Open, source-cited reference dataset of **3,235+ startup credit programs, cloud/AI grants, and Q1 2027 SaaS renewal alternatives** maintained by [StartupPerks](https://startupperks.co). Every record links directly to its provider source page and verified terms on StartupPerks.
+Open, source-cited reference dataset of **3,260+ startup credit programs, cloud/AI grants, and Q1 2027 SaaS renewal alternatives** maintained by [StartupPerks](https://startupperks.co). Every record links directly to its provider source page and verified terms on StartupPerks.
 
-- **Snapshot refreshed:** 2026-12-26
-- **Citable Zenodo DOI:** https://doi.org/10.5281/zenodo.25645496 (https://zenodo.org/records/25645496)
+- **Snapshot refreshed:** 2027-01-02
+- **Citable Zenodo DOI (2027-01-02):** https://doi.org/10.5281/zenodo.25887359 (https://zenodo.org/records/25887359; prior Dec 26, 2026 archive: https://doi.org/10.5281/zenodo.25645496)
 - **Live 2027 Startup Stack Savings & Renewal Calculator:** https://startupperks.co/stack-calculator
-- **Document & E-Signature Renewal Switch (W-9 / 1099):** https://startupperks.co/document-renewals
+- **Document & E-Signature Renewal Switch (W-9 / 1099):** https://startupperks.co/document-renewals ([Full Switch Guide](https://startupperks.co/blog/2027-contractor-onboarding-1099-w9-and-docusign-acrobat-docsend-renewal-switch-guide) | [signNow](https://startupperks.co/blog/signnow-for-founders) | [pdfFiller](https://startupperks.co/blog/pdffiller-for-founders) | [DocHub](https://startupperks.co/blog/dochub-for-founders) | [Papermark](https://startupperks.co/deals/papermark))
 - **Zero-Signup Embeddable Q1 2027 Perk Collections:** https://startupperks.co/collections
 - **Day-1 Solo & Micro-Team Launch Stacks:** https://startupperks.co/start/solo
-- **MCP Server (Claude, Gemini CLI, Cursor, ChatGPT):** https://startupperks.co/mcp-server (`https://startupperks.co/mcp`)
+- **MCP & A2A v0.3.0 Discovery:** https://startupperks.co/mcp-server (`https://startupperks.co/api/mcp`, A2A `https://startupperks.co/api/a2a`, AI Catalog `https://startupperks.co/.well-known/ai-catalog.json`, Server Card `https://startupperks.co/.well-known/mcp/server-card.json`)
 - **LLM-Ready Index & Feeds:** https://startupperks.co/llms.txt · https://startupperks.co/api/feeds/q1-2027-stacks · https://startupperks.co/api/feeds/q1-2027-collections
 
 
