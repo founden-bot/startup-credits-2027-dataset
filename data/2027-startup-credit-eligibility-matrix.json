@@ -1,0 +1,916 @@
+{
+  "title": "StartupPerks 2027 Startup Credit Eligibility Matrix",
+  "verified_on": "2027-01-02",
+  "license": "CC-BY-4.0",
+  "source": "https://startupperks.co/start",
+  "catalog_size": "3,264 programs across 2,600+ providers",
+  "mcp_endpoint": "https://startupperks.co/api/mcp",
+  "disclosure": "Some links on StartupPerks are partner links. StartupPerks may earn a commission when a founder applies or signs up through one.",
+  "records": [
+    {
+      "slug": "aws-activate-founders-package",
+      "providerSlug": "amazon-web-services",
+      "provider": "Amazon Web Services",
+      "programName": "AWS Activate Founders",
+      "category": "cloud-infra",
+      "statedValue": "Up to $5K credits",
+      "maxValueUsd": 5000,
+      "stages": [
+        "idea",
+        "pre-seed",
+        "seed",
+        "series-a"
+      ],
+      "fundingRequirement": "any-startup",
+      "maxFundingRaisedUsd": null,
+      "maxCompanyAgeYears": 10,
+      "geographies": [
+        "Global"
+      ],
+      "eligibilitySummary": "self-funded startups without an Activate provider",
+      "otherRequirements": "Pre-Series B, founded within ten years, with an AWS Paid Tier account. New to Activate credits or requesting more than previously received.",
+      "expiryOrRecurring": "Activate credits are valid up to 2 years from the date of issue; one-time enrollment.",
+      "sourceUrl": "https://aws.amazon.com/startups/credits",
+      "checkedOn": "2026-12-19",
+      "startupperksUrl": "https://startupperks.co/programs/aws-activate-founders-package",
+      "hasVerifiedPartnerRail": false,
+      "dealGuideUrl": null
+    },
+    {
+      "slug": "aws-activate-portfolio-package",
+      "providerSlug": "amazon-web-services",
+      "provider": "Amazon Web Services",
+      "programName": "AWS Activate Portfolio",
+      "category": "cloud-infra",
+      "statedValue": "Up to $200K credits",
+      "maxValueUsd": 200000,
+      "stages": [
+        "pre-seed",
+        "seed",
+        "series-a"
+      ],
+      "fundingRequirement": "vc-or-accelerator-backed",
+      "maxFundingRaisedUsd": null,
+      "maxCompanyAgeYears": 10,
+      "geographies": [
+        "Global"
+      ],
+      "eligibilitySummary": "pre-Series B teams with an Activate Provider Org ID",
+      "otherRequirements": "Founded within ten years. AWS account on the Paid Tier plan. An Activate Provider Org ID is required. New to Activate credits or requesting more than previously received.",
+      "expiryOrRecurring": "Activate credits are valid up to 2 years from the date of issue; one-time enrollment.",
+      "sourceUrl": "https://aws.amazon.com/startups/credits",
+      "checkedOn": "2026-12-19",
+      "startupperksUrl": "https://startupperks.co/programs/aws-activate-portfolio-package",
+      "hasVerifiedPartnerRail": false,
+      "dealGuideUrl": null
+    },
+    {
+      "slug": "clowdey-aws-credits",
+      "providerSlug": "clowdey",
+      "provider": "Clowdey",
+      "programName": "AWS credits through Clowdey",
+      "category": "cloud-infra",
+      "statedValue": "$25K in AWS credits with a pitch deck, and up to $100K for eligible funded startups, always subject to AWS approval",
+      "maxValueUsd": null,
+      "stages": [
+        "pre-seed",
+        "seed",
+        "series-a",
+        "series-b-plus"
+      ],
+      "fundingRequirement": "any-startup",
+      "maxFundingRaisedUsd": null,
+      "maxCompanyAgeYears": 10,
+      "geographies": [
+        "Global"
+      ],
+      "eligibilitySummary": "startups under 10 years old with less than $25,000 in prior AWS credits",
+      "otherRequirements": "You must join Clowdey's AWS Organization: Clowdey sees only your billing, never your data, code or configuration, and once the credits run out your ongoing AWS bill runs through Clowdey as billing partner. You can leave the organization in one click and billing returns to AWS. No minimum AWS spend and no long-term contract. Clowdey asks for your average monthly AWS spend, company details (pitch deck and LinkedIn) and payment details. Clowdey told StartupPerks the service is for companies under 10 years old.",
+      "expiryOrRecurring": "Credits are used against your AWS bill until they run out or expire under AWS's terms; afterwards Clowdey offers discounts on the ongoing bill.",
+      "sourceUrl": "https://clowdey.ai/pricing",
+      "checkedOn": "2026-12-28",
+      "startupperksUrl": "https://startupperks.co/programs/clowdey-aws-credits",
+      "hasVerifiedPartnerRail": true,
+      "dealGuideUrl": "https://startupperks.co/deals/clowdey"
+    },
+    {
+      "slug": "google-for-startups-cloud-program",
+      "providerSlug": "google-cloud",
+      "provider": "Google Cloud",
+      "programName": "Google for Startups Cloud Program",
+      "category": "cloud-infra",
+      "statedValue": "Up to $350K credits",
+      "maxValueUsd": 350000,
+      "stages": [
+        "pre-seed",
+        "seed",
+        "series-a"
+      ],
+      "fundingRequirement": "any-startup",
+      "maxFundingRaisedUsd": null,
+      "maxCompanyAgeYears": 5,
+      "geographies": [
+        "Global"
+      ],
+      "eligibilitySummary": "young startups with an MVP or verified funding through Series A",
+      "otherRequirements": "Start tier: founded in the past 2 years, with a working MVP, a clear business model and plans to seek venture funding soon. Funded tiers (Scale and Scale AI): verifiable Pre-Seed to Series A funding from a known investor, founded within the last 3 to 5 years depending on the tier, a working MVP, a clear roadmap and a verified company domain, and no more than $5,000 in earlier Google Cloud credits; angel, friends and family, grants, crowdfunding and private equity do not qualify for Scale. The AI tier: founded within the last 5 years, Pre-Seed/Seed rounds within the last 5 years or a Series A within the last 12 months (SAFEs qualify), and an AI-first product built on Gemini. Credits cover Google's own models, including the Gemini API, but not third-party models. No equity taken.",
+      "expiryOrRecurring": "Scale credits span two years: 100% of usage up to the year-one amount, then a 20% rebate on year-two spend up to $100,000. Each credit expires on the date Google states in writing when it issues it, or the date shown in your console. One-time enrollment.",
+      "sourceUrl": "https://cloud.google.com/startup",
+      "checkedOn": "2026-12-19",
+      "startupperksUrl": "https://startupperks.co/programs/google-for-startups-cloud-program",
+      "hasVerifiedPartnerRail": false,
+      "dealGuideUrl": null
+    },
+    {
+      "slug": "google-cloud-free-trial-credit",
+      "providerSlug": "google-cloud",
+      "provider": "Google Cloud",
+      "programName": "Google Cloud Free Trial",
+      "category": "cloud-infra",
+      "statedValue": "$300 in credit for 90 days",
+      "maxValueUsd": 300,
+      "stages": [
+        "any"
+      ],
+      "fundingRequirement": "none",
+      "maxFundingRaisedUsd": null,
+      "maxCompanyAgeYears": null,
+      "geographies": [
+        "Global"
+      ],
+      "otherRequirements": "New Google Cloud customers only: you must never have been a paying user of Google Cloud, Google Maps Platform or Firebase, and must not have signed up for the Free Trial before. A credit card or other payment method is required, and some countries also verify a bank account. US and Mexican government entities are not eligible unless Google agrees in writing.",
+      "expiryOrRecurring": "One-time. The credit is valid for 90 days from sign-up and the trial cannot be paused or extended; if you upgrade to a paid account, unused credit stays usable until those 90 days end.",
+      "sourceUrl": "https://docs.cloud.google.com/free/docs/free-cloud-features",
+      "checkedOn": "2026-12-29",
+      "startupperksUrl": "https://startupperks.co/programs/google-cloud-free-trial-credit",
+      "hasVerifiedPartnerRail": false,
+      "dealGuideUrl": null
+    },
+    {
+      "slug": "microsoft-for-startups-founders-hub",
+      "providerSlug": "microsoft",
+      "provider": "Microsoft",
+      "programName": "Microsoft for Startups",
+      "category": "cloud-infra",
+      "statedValue": "Up to $150K credits",
+      "maxValueUsd": 150000,
+      "stages": [
+        "idea",
+        "pre-seed",
+        "seed",
+        "series-a"
+      ],
+      "fundingRequirement": "any-startup",
+      "maxFundingRaisedUsd": null,
+      "maxCompanyAgeYears": null,
+      "geographies": [
+        "Global"
+      ],
+      "eligibilitySummary": "private software startups with a product they own",
+      "otherRequirements": "Software product owned by the company; privately held and for-profit; headquartered where Azure is available; no more than $350,000 in lifetime free Azure credits; not Series C or later; not an educational institution, government organization, consultancy or agency; not crypto mining. Business verification must be completed within 90 days of sign-up (or before usage reaches $200), and 5+ workloads reached within 180 days of verification, or the sponsorship is cancelled.",
+      "expiryOrRecurring": "Credits must be activated within 90 days of accepting the program agreement. The first $200 lasts up to 90 days from sign-up and the $5,000 milestone up to 180 days; reaching $25,000 gives a one-time two-year period, and Investor Network startups get two years from approval. Unused credits do not carry forward and extensions are not available. The subscription converts to pay-as-you-go when credits run out or expire.",
+      "sourceUrl": "https://www.microsoft.com/en-us/startups",
+      "checkedOn": "2026-12-19",
+      "startupperksUrl": "https://startupperks.co/programs/microsoft-for-startups-founders-hub",
+      "hasVerifiedPartnerRail": false,
+      "dealGuideUrl": null
+    },
+    {
+      "slug": "cloudflare-for-startups",
+      "providerSlug": "cloudflare",
+      "provider": "Cloudflare",
+      "programName": "Cloudflare for Startups",
+      "category": "cloud-infra",
+      "statedValue": "Up to $350K credits",
+      "maxValueUsd": 350000,
+      "stages": [
+        "pre-seed",
+        "seed",
+        "series-a",
+        "series-b-plus"
+      ],
+      "fundingRequirement": "any-startup",
+      "maxFundingRaisedUsd": null,
+      "maxCompanyAgeYears": 10,
+      "geographies": [
+        "Global"
+      ],
+      "eligibilitySummary": "first-time technology startups, with affiliated backing for higher tiers",
+      "otherRequirements": "A for-profit startup founded within the last 10 years and funded up to Series B, building a technology product, with a live website, a business email on its own domain and a public presence on LinkedIn, X or GitHub. First-time applicants only. The $100k and $350k tiers need funding from an affiliated partner. Not open to consultancies, agencies, MSPs, resellers, educational institutions or personal blogs.",
+      "expiryOrRecurring": "Credits last one year or until used up, whichever comes first. Cloudflare says it cannot approve extensions, and the program is open once per startup.",
+      "sourceUrl": "https://www.cloudflare.com/forstartups/",
+      "checkedOn": "2026-12-27",
+      "startupperksUrl": "https://startupperks.co/programs/cloudflare-for-startups",
+      "hasVerifiedPartnerRail": false,
+      "dealGuideUrl": null
+    },
+    {
+      "slug": "railway-referral-credits",
+      "providerSlug": "railway",
+      "provider": "Railway",
+      "programName": "Railway $20 credits for new users",
+      "category": "cloud-infra",
+      "statedValue": "$20 in credits",
+      "maxValueUsd": 20,
+      "stages": [
+        "any"
+      ],
+      "fundingRequirement": "none",
+      "maxFundingRaisedUsd": null,
+      "maxCompanyAgeYears": null,
+      "geographies": [
+        "Global"
+      ],
+      "otherRequirements": "For people who do not have a Railway account yet. The credits come with the referral link, so start from the link on this page.",
+      "expiryOrRecurring": "One-time credits for a new account. Railway's terms say usage credits have no cash value and end if the account is closed.",
+      "sourceUrl": "https://docs.railway.com/access/accounts",
+      "checkedOn": "2026-12-13",
+      "startupperksUrl": "https://startupperks.co/programs/railway-referral-credits",
+      "hasVerifiedPartnerRail": true,
+      "dealGuideUrl": "https://startupperks.co/deals/railway"
+    },
+    {
+      "slug": "railway-free-plan",
+      "providerSlug": "railway",
+      "provider": "Railway",
+      "programName": "Railway Free plan",
+      "category": "cloud-infra",
+      "statedValue": "Free plan ($5/mo credit + free static sites)",
+      "maxValueUsd": null,
+      "stages": [
+        "any"
+      ],
+      "fundingRequirement": "none",
+      "maxFundingRaisedUsd": null,
+      "maxCompanyAgeYears": null,
+      "geographies": [
+        "Global"
+      ],
+      "otherRequirements": "Container services and databases on the Free plan sleep after 5 to 10 minutes without outbound traffic and are capped at 1 project, up to 3 services (1 vCPU and 0.5 GB RAM each), 0.5 GB volume storage, and 10 GB object storage. Custom domains are 1 per static Website (not container services), and cron jobs require the 30-day Trial or Hobby ($5/mo).",
+      "expiryOrRecurring": "Free plan with no time limit ($5 monthly usage credit resets every billing cycle and does not roll over; static websites are free on all plans). The 30-day trial's one-time $5 grant expires after 30 days.",
+      "sourceUrl": "https://docs.railway.com/pricing/free-plan",
+      "checkedOn": "2026-12-13",
+      "startupperksUrl": "https://startupperks.co/programs/railway-free-plan",
+      "hasVerifiedPartnerRail": true,
+      "dealGuideUrl": "https://startupperks.co/deals/railway"
+    },
+    {
+      "slug": "cometapi-free-test-credits",
+      "providerSlug": "cometapi",
+      "provider": "CometAPI",
+      "programName": "CometAPI free test credits",
+      "category": "ai-ml",
+      "statedValue": "Free test credits",
+      "maxValueUsd": null,
+      "stages": [
+        "any"
+      ],
+      "fundingRequirement": "none",
+      "maxFundingRaisedUsd": null,
+      "maxCompanyAgeYears": null,
+      "geographies": [
+        "Global"
+      ],
+      "otherRequirements": "",
+      "expiryOrRecurring": "One-time test credits for a new account, then pay as you go.",
+      "sourceUrl": "https://www.cometapi.com/quickstart/",
+      "checkedOn": "2026-12-23",
+      "startupperksUrl": "https://startupperks.co/programs/cometapi-free-test-credits",
+      "hasVerifiedPartnerRail": true,
+      "dealGuideUrl": "https://startupperks.co/deals/cometapi"
+    },
+    {
+      "slug": "novita-ai-startup-program",
+      "providerSlug": "novita-ai",
+      "provider": "Novita AI",
+      "programName": "Novita AI Startup Program",
+      "category": "ai-ml",
+      "statedValue": "Up to $10,000 in Sandbox credits",
+      "maxValueUsd": 10000,
+      "stages": [
+        "seed",
+        "series-a",
+        "series-b-plus"
+      ],
+      "fundingRequirement": "vc-or-accelerator-backed",
+      "maxFundingRaisedUsd": null,
+      "maxCompanyAgeYears": null,
+      "geographies": [
+        "Global"
+      ],
+      "otherRequirements": "Novita lists three baseline criteria: venture-backed and Series B or earlier, an AI-native product or platform, and a new Novita user. The application form asks for total funding raised, your sandbox use case, your current sandbox provider, and current and expected sandbox spend.",
+      "expiryOrRecurring": "Credits are valid for up to six months, depending on the approved credit package.",
+      "sourceUrl": "https://startups.novita.ai/",
+      "checkedOn": "2026-12-27",
+      "startupperksUrl": "https://startupperks.co/programs/novita-ai-startup-program",
+      "hasVerifiedPartnerRail": true,
+      "dealGuideUrl": "https://startupperks.co/deals/novita-ai"
+    },
+    {
+      "slug": "deepgram-startup-program",
+      "providerSlug": "deepgram",
+      "provider": "Deepgram",
+      "programName": "Deepgram Startup Program",
+      "category": "ai-ml",
+      "statedValue": "Up to $100K credits",
+      "maxValueUsd": 100000,
+      "stages": [
+        "pre-seed",
+        "seed",
+        "series-a"
+      ],
+      "fundingRequirement": "any-startup",
+      "maxFundingRaisedUsd": null,
+      "maxCompanyAgeYears": null,
+      "geographies": [
+        "Global"
+      ],
+      "eligibilitySummary": "voice AI teams live or launching within six months",
+      "otherRequirements": "Must be an AI builder or early-stage startup, in production or launching within the next 6 months, and committed to actively building and engaging with the Deepgram community.",
+      "expiryOrRecurring": "Credits must be used within 12 months; review within ~1 week, credits deposited 24-48h after acceptance.",
+      "sourceUrl": "https://deepgram.com/startup-program",
+      "checkedOn": "2026-12-19",
+      "startupperksUrl": "https://startupperks.co/programs/deepgram-startup-program",
+      "hasVerifiedPartnerRail": false,
+      "dealGuideUrl": null
+    },
+    {
+      "slug": "deepgram-free-credits",
+      "providerSlug": "deepgram",
+      "provider": "Deepgram",
+      "programName": "Deepgram Free credit",
+      "category": "ai-ml",
+      "statedValue": "$200 in free credit",
+      "maxValueUsd": 200,
+      "stages": [
+        "any"
+      ],
+      "fundingRequirement": "none",
+      "maxFundingRaisedUsd": null,
+      "maxCompanyAgeYears": null,
+      "geographies": [
+        "Global"
+      ],
+      "otherRequirements": "The credit is given once to each new account.",
+      "expiryOrRecurring": "One-time credit that stays available until used up.",
+      "sourceUrl": "https://deepgram.com/pricing",
+      "checkedOn": "2026-12-29",
+      "startupperksUrl": "https://startupperks.co/programs/deepgram-free-credits",
+      "hasVerifiedPartnerRail": false,
+      "dealGuideUrl": null
+    },
+    {
+      "slug": "cloudways-cloudways-startup-program",
+      "providerSlug": "cloudways",
+      "provider": "Cloudways",
+      "programName": "Cloudways Startup Program",
+      "category": "cloud-infra",
+      "statedValue": "Up to $50,000 in credits, used as 15-20% off invoices",
+      "maxValueUsd": 50000,
+      "stages": [
+        "seed",
+        "series-a",
+        "series-b-plus"
+      ],
+      "fundingRequirement": "any-startup",
+      "maxFundingRaisedUsd": null,
+      "maxCompanyAgeYears": null,
+      "geographies": [
+        "Global"
+      ],
+      "otherRequirements": "Cannot be an agency. Funding thresholds vary by tier (BUILD < $1M or bootstrapped; GROW Series A; EXPAND Series B).",
+      "expiryOrRecurring": "Applications temporarily closed as of 2026; waitlist available",
+      "sourceUrl": "https://www.cloudways.com/en/startup-program.php",
+      "checkedOn": "2026-12-27",
+      "startupperksUrl": "https://startupperks.co/programs/cloudways-cloudways-startup-program",
+      "hasVerifiedPartnerRail": true,
+      "dealGuideUrl": "https://startupperks.co/deals/cloudways"
+    },
+    {
+      "slug": "mercury-business-banking-new-account-cash-bonus",
+      "providerSlug": "mercury",
+      "provider": "Mercury",
+      "programName": "Mercury Business Banking + Referral Bonus",
+      "category": "banking-fintech",
+      "statedValue": "Referral bonus (amount shown on the referral page)",
+      "maxValueUsd": null,
+      "stages": [
+        "idea",
+        "pre-seed",
+        "seed",
+        "series-a",
+        "any"
+      ],
+      "fundingRequirement": "any-startup",
+      "maxFundingRaisedUsd": null,
+      "maxCompanyAgeYears": null,
+      "geographies": [
+        "US"
+      ],
+      "otherRequirements": "New Mercury customers who sign up through a referral link; a US-registered company with an EIN. The thresholds and amount are shown on the referral page.",
+      "expiryOrRecurring": "Referral terms as displayed on the referral page.",
+      "sourceUrl": "https://mercury.com/legal/referred-customer-agreement",
+      "checkedOn": "2026-12-27",
+      "startupperksUrl": "https://startupperks.co/programs/mercury-business-banking-new-account-cash-bonus",
+      "hasVerifiedPartnerRail": true,
+      "dealGuideUrl": "https://startupperks.co/deals/mercury"
+    },
+    {
+      "slug": "mercury-startup-banking-perks-marketplace",
+      "providerSlug": "mercury",
+      "provider": "Mercury",
+      "programName": "Mercury (startup banking + Perks marketplace)",
+      "category": "banking-fintech",
+      "statedValue": "Free business banking + partner perks marketplace",
+      "maxValueUsd": null,
+      "stages": [
+        "any"
+      ],
+      "fundingRequirement": "none",
+      "maxFundingRaisedUsd": null,
+      "maxCompanyAgeYears": null,
+      "geographies": [
+        "US"
+      ],
+      "otherRequirements": "Eligible businesses registered in the US or a US territory with current or planned US operations. Founders may live abroad in supported countries. If you have applied for an EIN and are waiting, Mercury may accept a completed Form SS-4. If approved, supply your EIN and IRS confirmation letter within 90 days of account approval.",
+      "expiryOrRecurring": "Ongoing perks marketplace; individual partner offers have their own terms.",
+      "sourceUrl": "https://mercury.com/perks",
+      "checkedOn": "2026-12-20",
+      "startupperksUrl": "https://startupperks.co/programs/mercury-startup-banking-perks-marketplace",
+      "hasVerifiedPartnerRail": true,
+      "dealGuideUrl": "https://startupperks.co/deals/mercury"
+    },
+    {
+      "slug": "airwallex-for-startups",
+      "providerSlug": "airwallex",
+      "provider": "Airwallex",
+      "programName": "Airwallex for Startups (Australia and New Zealand)",
+      "category": "banking-fintech",
+      "statedValue": "3 months of Grow + fee-free AUD$100K",
+      "maxValueUsd": null,
+      "stages": [
+        "pre-seed",
+        "seed",
+        "series-a"
+      ],
+      "fundingRequirement": "any-startup",
+      "maxFundingRaisedUsd": null,
+      "maxCompanyAgeYears": null,
+      "geographies": [
+        "Australia",
+        "New Zealand"
+      ],
+      "otherRequirements": "For startups with a business entity registered in Australia or New Zealand (a valid ABN or NZBN) and an active Airwallex account; Airwallex prioritises startups that have raised external funding (angel, seed or institutional rounds). New customers only; eligibility requirements and terms apply.",
+      "expiryOrRecurring": "The free plan months last 3 months; the fee waivers cover the first AUD$100,000 of payments and of conversions.",
+      "sourceUrl": "https://www.airwallex.com/en-au/startups",
+      "checkedOn": "2026-12-27",
+      "startupperksUrl": "https://startupperks.co/programs/airwallex-for-startups",
+      "hasVerifiedPartnerRail": true,
+      "dealGuideUrl": "https://startupperks.co/deals/airwallex"
+    },
+    {
+      "slug": "airwallex-free-plan",
+      "providerSlug": "airwallex",
+      "provider": "Airwallex",
+      "programName": "Airwallex Explore plan",
+      "category": "banking-fintech",
+      "statedValue": "Free plan (up to 5 Spend users)",
+      "maxValueUsd": null,
+      "stages": [
+        "any"
+      ],
+      "fundingRequirement": "none",
+      "maxFundingRaisedUsd": null,
+      "maxCompanyAgeYears": null,
+      "geographies": [
+        "United States",
+        "Canada",
+        "United Kingdom",
+        "EEA",
+        "Switzerland",
+        "Australia",
+        "New Zealand",
+        "Hong Kong",
+        "Singapore",
+        "China",
+        "Taiwan",
+        "Japan",
+        "South Korea",
+        "India",
+        "Indonesia",
+        "Malaysia",
+        "Philippines",
+        "Thailand",
+        "Vietnam",
+        "Israel",
+        "Brazil",
+        "Mexico",
+        "Costa Rica",
+        "Puerto Rico"
+      ],
+      "otherRequirements": "The business must be registered in a country Airwallex supports. For new US and Canada customers, Explore is $0 a month while the business holds a $10k minimum balance and $29 a month otherwise, with up to 5 free Spend users. The monthly fee is charged per business legal entity.",
+      "expiryOrRecurring": "Free for as long as the $10k minimum balance is held; otherwise $29 a month after the 1-month trial (new US and Canada customers).",
+      "sourceUrl": "https://www.airwallex.com/pricing",
+      "checkedOn": "2026-12-22",
+      "startupperksUrl": "https://startupperks.co/programs/airwallex-free-plan",
+      "hasVerifiedPartnerRail": true,
+      "dealGuideUrl": "https://startupperks.co/deals/airwallex"
+    },
+    {
+      "slug": "firstbase-start-us-incorporation-perks",
+      "providerSlug": "firstbase",
+      "provider": "Firstbase",
+      "programName": "Firstbase Start (US incorporation + perks)",
+      "category": "finance-ops",
+      "statedValue": "Credits",
+      "maxValueUsd": null,
+      "stages": [
+        "idea",
+        "pre-seed"
+      ],
+      "fundingRequirement": "none",
+      "maxFundingRaisedUsd": null,
+      "maxCompanyAgeYears": null,
+      "geographies": [
+        "United States",
+        "Global"
+      ],
+      "otherRequirements": "Available to non-US and US founders; perks require incorporating through Firstbase.",
+      "expiryOrRecurring": "Formation is a paid one-time service plus ongoing compliance; perks available after incorporation.",
+      "sourceUrl": "https://www.firstbase.io/start",
+      "checkedOn": "2027-01-02",
+      "startupperksUrl": "https://startupperks.co/programs/firstbase-start-us-incorporation-perks",
+      "hasVerifiedPartnerRail": true,
+      "dealGuideUrl": "https://startupperks.co/deals/firstbase"
+    },
+    {
+      "slug": "doola-us-company-formation",
+      "providerSlug": "doola",
+      "provider": "doola",
+      "programName": "doola US LLC or C-Corp formation for founders anywhere",
+      "category": "finance-ops",
+      "statedValue": "30-day bookkeeping trial",
+      "maxValueUsd": null,
+      "stages": [
+        "any"
+      ],
+      "fundingRequirement": "none",
+      "maxFundingRaisedUsd": null,
+      "maxCompanyAgeYears": null,
+      "geographies": [
+        "Global"
+      ],
+      "otherRequirements": "State filing fees come on top of the plan price and vary by state. Opening the US bank account takes a passport or US government ID for each founder or majority owner.",
+      "expiryOrRecurring": "Plans renew yearly; the Pulse trial lasts 30 days, then $300 a year.",
+      "sourceUrl": "https://www.doola.com/pricing/",
+      "checkedOn": "2026-11-10",
+      "startupperksUrl": "https://startupperks.co/programs/doola-us-company-formation",
+      "hasVerifiedPartnerRail": true,
+      "dealGuideUrl": "https://startupperks.co/deals/doola"
+    },
+    {
+      "slug": "fondo-startup-bookkeeping-tax-credits",
+      "providerSlug": "fondo",
+      "provider": "Fondo",
+      "programName": "Fondo Startup Bookkeeping & TaxPass",
+      "category": "finance-ops",
+      "statedValue": "Paid accounting",
+      "maxValueUsd": null,
+      "stages": [
+        "pre-seed",
+        "seed",
+        "series-a",
+        "any"
+      ],
+      "fundingRequirement": "incorporated-only",
+      "maxFundingRaisedUsd": null,
+      "maxCompanyAgeYears": null,
+      "geographies": [
+        "United States"
+      ],
+      "eligibilitySummary": "US companies buying tax or bookkeeping services",
+      "otherRequirements": "US companies, including Delaware C-Corps. The payroll tax election depends on qualifying research, gross receipts history and payroll tax liability. Confirm the R&D study fee separately.",
+      "expiryOrRecurring": "Ongoing plans; pause or cancel anytime with no penalty.",
+      "sourceUrl": "https://www.fondo.com/pricing",
+      "checkedOn": "2026-12-19",
+      "startupperksUrl": "https://startupperks.co/programs/fondo-startup-bookkeeping-tax-credits",
+      "hasVerifiedPartnerRail": true,
+      "dealGuideUrl": "https://startupperks.co/deals/fondo"
+    },
+    {
+      "slug": "freshbooks-new-customer-discount",
+      "providerSlug": "freshbooks",
+      "provider": "FreshBooks",
+      "programName": "FreshBooks New-Customer Discount",
+      "category": "finance-ops",
+      "statedValue": "80% off for 4 months",
+      "maxValueUsd": null,
+      "stages": [
+        "any"
+      ],
+      "fundingRequirement": "none",
+      "maxFundingRaisedUsd": null,
+      "maxCompanyAgeYears": null,
+      "geographies": [
+        "Global"
+      ],
+      "otherRequirements": "New customers only.",
+      "expiryOrRecurring": "Limited-time promotion: the first 4 months at 80% off, then the regular price.",
+      "sourceUrl": "https://www.freshbooks.com/pricing",
+      "checkedOn": "2026-11-01",
+      "startupperksUrl": "https://startupperks.co/programs/freshbooks-new-customer-discount",
+      "hasVerifiedPartnerRail": true,
+      "dealGuideUrl": "https://startupperks.co/deals/freshbooks"
+    },
+    {
+      "slug": "numeral-startupperks-20-off",
+      "providerSlug": "numeral",
+      "provider": "Numeral",
+      "programName": "Numeral startup offer",
+      "category": "finance-ops",
+      "statedValue": "20% off registrations and filings (first year)",
+      "maxValueUsd": null,
+      "stages": [
+        "any"
+      ],
+      "fundingRequirement": "none",
+      "maxFundingRaisedUsd": null,
+      "maxCompanyAgeYears": null,
+      "geographies": [
+        "United States",
+        "Global"
+      ],
+      "otherRequirements": "For businesses that come to Numeral through StartupPerks. The 20% applies to registrations and filings in your first year; Numeral's regular prices apply after that. No company age, funding stage or location requirement.",
+      "expiryOrRecurring": "First year: 20% off registrations and filings, then Numeral's regular per-return and per-registration prices.",
+      "sourceUrl": "https://www.numeral.com/partner/startupperks",
+      "checkedOn": "2026-11-17",
+      "startupperksUrl": "https://startupperks.co/programs/numeral-startupperks-20-off",
+      "hasVerifiedPartnerRail": true,
+      "dealGuideUrl": "https://startupperks.co/deals/numeral"
+    },
+    {
+      "slug": "rippling-for-startups-months-free-promo",
+      "providerSlug": "rippling",
+      "provider": "Rippling",
+      "programName": "Rippling Startup Stack (6 months free for startups)",
+      "category": "security-legal-hr",
+      "statedValue": "Up to 6 months free",
+      "maxValueUsd": null,
+      "stages": [
+        "seed",
+        "series-a",
+        "series-b-plus"
+      ],
+      "fundingRequirement": "vc-or-accelerator-backed",
+      "maxFundingRaisedUsd": null,
+      "maxCompanyAgeYears": null,
+      "geographies": [
+        "US",
+        "UK",
+        "Ireland",
+        "Germany",
+        "France"
+      ],
+      "eligibilitySummary": "new customers backed by venture capital",
+      "otherRequirements": "You need venture backing and incorporation in the US, UK, Ireland, Germany, France or another eligible jurisdiction. Current and former Rippling customers are excluded. Sign within 30 days of your demo. The minimum term is 18 months for 1 to 50 full-time employees and 24 months for 52 or more. At exactly 51, ask for a written term. One offer per company. Rippling may require a case study.",
+      "expiryOrRecurring": "First 6 months of subscription charges (3 months for EOR) on an 18 or 24 month contract",
+      "sourceUrl": "https://www.rippling.com/lp/startupstack",
+      "checkedOn": "2026-12-30",
+      "startupperksUrl": "https://startupperks.co/programs/rippling-for-startups-months-free-promo",
+      "hasVerifiedPartnerRail": true,
+      "dealGuideUrl": "https://startupperks.co/deals/rippling"
+    },
+    {
+      "slug": "deel-startup-program-free-hr-perks-new-customer-credit",
+      "providerSlug": "deel",
+      "provider": "Deel",
+      "programName": "Deel Startup Program (free U.S. payroll for founders)",
+      "category": "security-legal-hr",
+      "statedValue": "Free U.S. payroll for founders for life",
+      "maxValueUsd": null,
+      "stages": [
+        "idea",
+        "pre-seed",
+        "seed",
+        "series-a",
+        "any"
+      ],
+      "fundingRequirement": "any-startup",
+      "maxFundingRaisedUsd": null,
+      "maxCompanyAgeYears": null,
+      "geographies": [
+        "United States"
+      ],
+      "eligibilitySummary": "founders on U.S. payroll",
+      "otherRequirements": "Deel lists the $500,000 funding threshold for the five seats. Ask Deel to confirm founder eligibility and which services your quote covers.",
+      "expiryOrRecurring": "Deel describes founder payroll and the five qualifying seats as free for life. Confirm any additional fees in the written quote.",
+      "sourceUrl": "https://www.deel.com/segments/startups/",
+      "checkedOn": "2026-12-30",
+      "startupperksUrl": "https://startupperks.co/programs/deel-startup-program-free-hr-perks-new-customer-credit",
+      "hasVerifiedPartnerRail": true,
+      "dealGuideUrl": "https://startupperks.co/deals/deel"
+    },
+    {
+      "slug": "navan-business-free",
+      "providerSlug": "navan",
+      "provider": "Navan",
+      "programName": "Navan Business (free travel, expense free for 5 users)",
+      "category": "finance-ops",
+      "statedValue": "Free for up to 300 employees",
+      "maxValueUsd": null,
+      "stages": [
+        "any"
+      ],
+      "fundingRequirement": "none",
+      "maxFundingRaisedUsd": null,
+      "maxCompanyAgeYears": null,
+      "geographies": [
+        "Global"
+      ],
+      "otherRequirements": "",
+      "expiryOrRecurring": "Free plan, ongoing; expense management is free for up to 5 expensing users a month.",
+      "sourceUrl": "https://navan.com/pricing",
+      "checkedOn": "2026-10-16",
+      "startupperksUrl": "https://startupperks.co/programs/navan-business-free",
+      "hasVerifiedPartnerRail": true,
+      "dealGuideUrl": "https://startupperks.co/deals/navan"
+    },
+    {
+      "slug": "signnow-free-trial",
+      "providerSlug": "signnow",
+      "provider": "SignNow",
+      "programName": "SignNow free trial and API invites",
+      "category": "security-legal-hr",
+      "statedValue": "7-day free trial, 250 API invites",
+      "maxValueUsd": null,
+      "stages": [
+        "any"
+      ],
+      "fundingRequirement": "none",
+      "maxFundingRaisedUsd": null,
+      "maxCompanyAgeYears": null,
+      "geographies": [
+        "Global"
+      ],
+      "otherRequirements": "The 250 free signature invites are for the API; paid plan prices are listed on SignNow's separate pricing page.",
+      "expiryOrRecurring": "7-day free trial, then paid plans.",
+      "sourceUrl": "https://www.signnow.com/",
+      "checkedOn": "2026-12-27",
+      "startupperksUrl": "https://startupperks.co/programs/signnow-free-trial",
+      "hasVerifiedPartnerRail": true,
+      "dealGuideUrl": "https://startupperks.co/deals/signnow"
+    },
+    {
+      "slug": "dochub-free-plan",
+      "providerSlug": "dochub",
+      "provider": "DocHub",
+      "programName": "DocHub free plan and 30-day Pro trial",
+      "category": "productivity-saas",
+      "statedValue": "Free plan + 30-day Pro trial",
+      "maxValueUsd": null,
+      "stages": [
+        "any"
+      ],
+      "fundingRequirement": "none",
+      "maxFundingRaisedUsd": null,
+      "maxCompanyAgeYears": null,
+      "geographies": [
+        "Global"
+      ],
+      "otherRequirements": "The Free plan's core tools are limited to 3 uses a month. Pro features for teammates are paid per member.",
+      "expiryOrRecurring": "The Free plan has no end date; the Pro trial lasts 30 days, then the account moves to the Free plan unless you buy a plan.",
+      "sourceUrl": "https://dochub.com/pricing",
+      "checkedOn": "2026-12-12",
+      "startupperksUrl": "https://startupperks.co/programs/dochub-free-plan",
+      "hasVerifiedPartnerRail": true,
+      "dealGuideUrl": "https://startupperks.co/deals/dochub"
+    },
+    {
+      "slug": "pdffiller-free-trial",
+      "providerSlug": "pdffiller",
+      "provider": "pdfFiller",
+      "programName": "pdfFiller free 30-day trial",
+      "category": "productivity-saas",
+      "statedValue": "Free 30-day trial, 180-day refunds",
+      "maxValueUsd": null,
+      "stages": [
+        "any"
+      ],
+      "fundingRequirement": "none",
+      "maxFundingRaisedUsd": null,
+      "maxCompanyAgeYears": null,
+      "geographies": [
+        "Global"
+      ],
+      "otherRequirements": "You choose a plan to start the trial; the page does not say whether the trial needs a card. Cancel before the trial ends if you do not want the plan, or ask for the refund within 180 days of cancelling.",
+      "expiryOrRecurring": "30-day free trial (Premium), then the plan you chose; cancel anytime.",
+      "sourceUrl": "https://www.pdffiller.com/en/services.htm",
+      "checkedOn": "2026-12-12",
+      "startupperksUrl": "https://startupperks.co/programs/pdffiller-free-trial",
+      "hasVerifiedPartnerRail": true,
+      "dealGuideUrl": "https://startupperks.co/deals/pdffiller"
+    },
+    {
+      "slug": "papermark-data-rooms-free-trial",
+      "providerSlug": "papermark",
+      "provider": "Papermark",
+      "programName": "Papermark Data Rooms 7-day free trial",
+      "category": "finance-ops",
+      "statedValue": "7-day Data Rooms trial",
+      "maxValueUsd": null,
+      "stages": [
+        "pre-seed",
+        "seed",
+        "series-a"
+      ],
+      "fundingRequirement": "none",
+      "maxFundingRaisedUsd": null,
+      "maxCompanyAgeYears": null,
+      "geographies": [
+        "Global"
+      ],
+      "otherRequirements": "The trial is for the paid Data Rooms plan, not the free document-sharing plan.",
+      "expiryOrRecurring": "7-day trial, then a paid plan.",
+      "sourceUrl": "https://www.papermark.com/pricing",
+      "checkedOn": "2026-10-28",
+      "startupperksUrl": "https://startupperks.co/programs/papermark-data-rooms-free-trial",
+      "hasVerifiedPartnerRail": true,
+      "dealGuideUrl": "https://startupperks.co/deals/papermark"
+    },
+    {
+      "slug": "calilio-lite-free-plan",
+      "providerSlug": "calilio",
+      "provider": "Calilio",
+      "programName": "Calilio Lite Free Plan",
+      "category": "productivity-saas",
+      "statedValue": "Free Lite plan (up to 3 users); Standard $12/user/mo yearly",
+      "maxValueUsd": null,
+      "stages": [
+        "any"
+      ],
+      "fundingRequirement": "none",
+      "maxFundingRaisedUsd": null,
+      "maxCompanyAgeYears": null,
+      "geographies": [
+        "Global"
+      ],
+      "otherRequirements": "Lite covers up to 3 users with pay-as-you-go wallet billing at 1.5x Standard rates and numbers from $7/month. Standard covers up to 10 users ($12/user/month billed annually or $15 monthly) and Premium covers unlimited users ($28/user/month billed annually or $35 monthly).",
+      "expiryOrRecurring": "Ongoing free Lite plan; Standard and Premium paid plans carry a 14-day money-back guarantee.",
+      "sourceUrl": "https://calilio.com/pricing",
+      "checkedOn": "2027-01-01",
+      "startupperksUrl": "https://startupperks.co/programs/calilio-lite-free-plan",
+      "hasVerifiedPartnerRail": true,
+      "dealGuideUrl": "https://startupperks.co/deals/calilio"
+    },
+    {
+      "slug": "superlist-free-plan",
+      "providerSlug": "superlist",
+      "provider": "Superlist",
+      "programName": "Superlist Free plan",
+      "category": "productivity-saas",
+      "statedValue": "Free plan (5 lists, unlimited tasks)",
+      "maxValueUsd": null,
+      "stages": [
+        "any"
+      ],
+      "fundingRequirement": "none",
+      "maxFundingRaisedUsd": null,
+      "maxCompanyAgeYears": null,
+      "geographies": [
+        "Global"
+      ],
+      "otherRequirements": "",
+      "expiryOrRecurring": "Free with no time limit, within the plan's limits.",
+      "sourceUrl": "https://www.superlist.com/pricing",
+      "checkedOn": "2026-10-04",
+      "startupperksUrl": "https://startupperks.co/programs/superlist-free-plan",
+      "hasVerifiedPartnerRail": true,
+      "dealGuideUrl": "https://startupperks.co/deals/superlist"
+    },
+    {
+      "slug": "meshy-free-plan",
+      "providerSlug": "meshy",
+      "provider": "Meshy",
+      "programName": "Meshy Free Plan",
+      "category": "ai-ml",
+      "statedValue": "100 free credits a month",
+      "maxValueUsd": null,
+      "stages": [
+        "any"
+      ],
+      "fundingRequirement": "none",
+      "maxFundingRaisedUsd": null,
+      "maxCompanyAgeYears": null,
+      "geographies": [
+        "Global"
+      ],
+      "otherRequirements": "Free plan outputs are licensed under CC BY 4.0 (commercial use permitted with attribution); private outputs without attribution and API access require a paid plan (Pro or higher).",
+      "expiryOrRecurring": "100 credits every month, resetting at 00:00 UTC on the first day of each month.",
+      "sourceUrl": "https://docs.meshy.ai/en/webapp/pricing",
+      "checkedOn": "2026-12-09",
+      "startupperksUrl": "https://startupperks.co/programs/meshy-free-plan",
+      "hasVerifiedPartnerRail": true,
+      "dealGuideUrl": "https://startupperks.co/deals/meshy"
+    }
+  ]
+}
